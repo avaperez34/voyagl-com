@@ -1,22 +1,24 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Voyagl — Where to go NOW? Sun, bars, peace, business</title><meta name="description" content="Voyagl scores 83 cities and touristic places for sun, bars, peace, business, beach, budget and culture. Transparent methodology, no invented ratings."><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/logo.svg"><meta property="og:image" content="https://voyagl.com/assets/logo.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://voyagl.com/assets/logo.svg"><link rel="stylesheet" href="assets/style.css"></head><body>
-<header><nav><a class="brand" href="./"><img src="assets/logo.svg" alt="Voyagl travelling parrot logo">VOYAGL</a><div class="menu"><a class="cocktail c1" href="compare.html"><span class="straw"></span><span class="garnish"></span><span class="liquid">⚖ Compare</span><span class="stem"></span><span class="base"></span></a><a class="cocktail c2" href="premium.html"><span class="straw"></span><span class="garnish"></span><span class="liquid">★ Premium</span><span class="stem"></span><span class="base"></span></a><a class="cocktail c3" href="methodology.html"><span class="straw"></span><span class="garnish"></span><span class="liquid">🧭 Method</span><span class="stem"></span><span class="base"></span></a></div></nav>
-<h1>Where to go<br><span>NOW?</span></h1><p class="sub">Sunbath, good bars and peace — plus business, beach, budget &amp; culture. One transparent score for <b>83 cities and touristic places</b>, from Dubai and Sydney to Zanzibar and Jakarta.</p>
-<div id="presets"><button data-p="Sunbath + Bars + Peace">Sunbath + Bars + Peace</button><button data-p="Business trip">Business trip</button><button data-p="Beach holiday">Beach holiday</button><button data-p="Budget explorer">Budget explorer</button><button data-p="Culture + Food scene">Culture + Food scene</button></div>
-<p class="sub">Pick your kind of trip, month and starting city.</p>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Voyagl: where to go now</title><meta name="description" content="Voyagl scores 83 cities and touristic places for sun, bars, peace, business, beach, budget and culture. Transparent methodology, no invented ratings."><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/logo.svg"><meta property="og:image" content="https://voyagl.com/assets/logo.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://voyagl.com/assets/logo.svg"><link rel="stylesheet" href="assets/style.css?v=23"></head><body><main>
+<header class="top"><img src="assets/logo.svg" alt=""><b class="brand">VOYAGL</b><a class="btn" href="compare.html">Compare</a><a class="btn" href="premium.html">Premium</a></header>
+<h1>Where to go <span>now?</span></h1>
+<p class="soft">One transparent score for 83 places. Pick your kind of trip.</p>
+<div class="row" id="modes">
+<button data-p="Sunbath + Bars + Peace" aria-pressed="true">Sun · Bars · Peace</button><button data-p="Business trip" aria-pressed="false">Business</button><button data-p="Beach holiday" aria-pressed="false">Beach</button><button data-p="Budget explorer" aria-pressed="false">Budget</button><button data-p="Culture + Food scene" aria-pressed="false">Culture · Food</button>
+</div>
+<input id="q" type="search" aria-label="Search place or country" placeholder="Search place or country">
 <div class="controls"><select id="month" aria-label="Travel month"></select><select id="from" aria-label="Your city"></select></div>
-<details class="prio"><summary>Set my own priorities</summary><div id="sliders"></div></details>
-<p><input id="q" type="search" placeholder="Search place or country — try Zanzibar, Jakarta…" style="width:min(560px,92%)" aria-label="Search places"></p>
-<div id="short" aria-live="polite"></div></header>
-<main><h2 id="title"></h2><p id="note" class="sub"></p><div id="list"></div><p><button id="more"></button></p>
+<details><summary>Set my own priorities</summary><div id="sliders"></div></details>
+<div id="short" aria-live="polite"></div>
+<h2 id="title">Top for Sun · Bars · Peace</h2><p id="note" class="soft"></p><div id="list"></div>
+<button id="more">Show all 83 places</button>
 <div class="grid"><div class="card"><h3>🌦 Live weather</h3><p>Open-Meteo current weather + best-month calendar on every place page.</p></div><div class="card"><h3>🛂 Visa &amp; safety</h3><p>Official-source visa orientation (passport-dependent) and Global Peace Index 2025.</p></div><div class="card"><h3>⚖ Compare</h3><p><a href="compare.html">Any 2 places</a>, every sub-score side by side.</p></div><div class="card"><h3>🎉 Events &amp; costs</h3><p>Recurring festivals, currency and cost index (NYC=100, approximate).</p></div></div>
-<section class="premium"><h2>Premium sells the decision — not someone else's reviews</h2><p>Free: Voyagl scores for all 83 places. Premium: alerts when a place's score changes, advanced compare, saved trips and API access to <b>Voyagl's own scores</b>. Google/Tripadvisor ratings, when added, are fetched live only when you tap a place — never cached, never resold. Rankings are never for sale. <a href="premium.html" style="color:#fff;font-weight:800">See Premium →</a></p></section></main>
-<footer>Voyagl · Sunset Atlas · 🦜 the travelling parrot · Scores checked 2026-12-29 · Editorial tiers labelled, no invented ratings · <a href="methodology.html">Methodology</a> · <a href="privacy.html">Privacy</a></footer>
-<script>
-// Integrated from Perez uploaded prototype (index.html/places.json, 2026-12-29):
-// month + departure city + priority sliders + shortlist/share + why/downside.
+<section class="premium"><h2>Premium sells the decision — not someone else's reviews</h2><p class="soft">Free: Voyagl scores for all 83 places. Premium: alerts when a place's score changes, advanced compare, saved trips and API access to <b>Voyagl's own scores</b>. Google/Tripadvisor ratings, when added, are fetched live only when you tap a place — never cached, never resold. Rankings are never for sale. <a href="premium.html">See Premium →</a></p></section>
+<p class="footlinks"><a href="methodology.html">How we score</a><a href="privacy.html">Privacy</a></p>
+</main><script>
+// Design: Perez uploaded index/screenshot (dark navy, coral pill, teal score) + features.
 // Affiliate links: {q} becomes place name. Empty = hidden. Commission never changes rankings.
 const BOOKING={Hotels:'',Flights:'',Activities:''};
-const MODES={'Sunbath + Bars + Peace':'sun','Business trip':'business','Beach holiday':'beach','Budget explorer':'budget','Culture + Food scene':'culture'};
+const MODES={'Sunbath + Bars + Peace':['sun','Sun · Bars · Peace'],'Business trip':['business','Business'],'Beach holiday':['beach','Beach'],'Budget explorer':['budget','Budget'],'Culture + Food scene':['culture','Culture · Food']};
 const KEYS={sun:'Sun',bars:'Bars',peace:'Peace',budget:'Budget'};
 const CITIES={'':'From anywhere',London:[51.5,-.13],Paris:[48.86,2.35],'New York':[40.71,-74],Casablanca:[33.57,-7.59],Dubai:[25.2,55.27],Singapore:[1.35,103.82]};
 let places=[],preset='Sunbath + Bars + Peace',weights={},all=false,saved=[];
@@ -25,7 +27,7 @@ const shared=new URLSearchParams(location.hash.slice(1)).get('list');
 if(shared)saved=shared.split(',').slice(0,3);
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-function score(p){let s=p.scores[MODES[preset]];
+function score(p){let s=p.scores[MODES[preset][0]];
  const w=Object.entries(weights).filter(([,v])=>v>0);
  if(w.length&&p.sub)s=w.reduce((t,[k,v])=>t+p.sub[k]*v,0)/w.reduce((t,[,v])=>t+v,0);
  const m=$('month').value; if(s!=null&&m!==''&&p.months)s=(s+p.months[m])/2; return s;}
@@ -35,23 +37,22 @@ function hours(p){const a=CITIES[$('from').value];if(!Array.isArray(a))return ''
  const km=12742*Math.asin(Math.sqrt(h));
  return km<50?'':' · about '+Math.round(km/800+.5)+' h flying, if direct';}
 function card(p,i){const s=score(p);
- const why=Object.entries(KEYS).map(([k,n])=>n+': '+esc(p.sub[k])).join(' · ');
- const links=Object.entries(BOOKING).filter(([,u])=>u).map(([n,u])=>'<a class="savebtn" rel="sponsored noopener" target="_blank" href="'+u.replace('{q}',encodeURIComponent(p.name))+'">'+n+'</a>').join('');
- return '<div class="row"><span class="rank">'+(i+1)+'</span><div><h3><a href="places/'+p.id+'.html" style="color:#fff">'+esc(p.name)+'</a></h3><p>'+esc(p.country)+hours(p)+' · '+esc(p.landmark)+'</p>'
- +'<details><summary>Why this score</summary><p class="why">'+why+'<br>Downside: '+esc(p.downside)+'</p></details>'
- +'<button class="savebtn" data-save="'+esc(p.id)+'" aria-pressed="'+saved.includes(p.id)+'">'+(saved.includes(p.id)?'Saved':'Save')+'</button>'+links
- +(links?'<p><small>We may earn a commission. It never changes rankings.</small></p>':'')
- +'</div><span class="score">'+s.toFixed(1)+'</span></div>';}
+ const why=Object.entries(KEYS).map(([k,n])=>n+': '+esc(p.sub[k])).join('<br>');
+ const links=Object.entries(BOOKING).filter(([,u])=>u).map(([n,u])=>'<a class="btn" rel="sponsored noopener" target="_blank" href="'+u.replace('{q}',encodeURIComponent(p.name))+'">'+n+'</a>').join('');
+ return '<article><div class="top"><b class="rank">'+(i+1)+'</b><div><b><a href="places/'+p.id+'.html">'+esc(p.name)+'</a></b><br><small>'+esc(p.country)+hours(p)+'</small></div><span class="score">'+s.toFixed(1)+'</span></div>'
+ +'<details><summary>Why this score</summary><p>'+why+'</p><p>'+esc(p.landmark)+'</p>'+(p.downside?'<p>Downside: '+esc(p.downside)+'</p>':'')+'</details>'
+ +'<div class="row"><button class="savebtn" data-save="'+esc(p.id)+'" aria-pressed="'+saved.includes(p.id)+'">'+(saved.includes(p.id)?'Saved':'Save')+'</button>'+links+'</div>'
+ +(links?'<small>We may earn a commission. It never changes rankings.</small>':'')+'</article>';}
 function render(){const q=$('q').value.toLowerCase();
  const found=places.filter(p=>(p.name+' '+p.country).toLowerCase().includes(q)).sort((a,b)=>score(b)-score(a));
  const custom=Object.values(weights).some(v=>v>0);
- $('title').textContent=(custom?'Top for your priorities':preset)+' · '+found.length+' places';
+ $('title').textContent=custom?'Top for your priorities':'Top for '+MODES[preset][1];
  $('note').textContent=!found.length?'No match. Try another name.':($('month').value!==''?'Month score blends preset with that month’s climate comfort.':'');
- document.querySelectorAll('#presets button').forEach(b=>b.classList.toggle('on',b.dataset.p===preset&&!custom));
- $('list').innerHTML=found.slice(0,all?found.length:10).map(card).join('')||'<p>No place matches — try another spelling.</p>';
+ document.querySelectorAll('#modes button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===preset&&!custom));
+ $('list').innerHTML=found.slice(0,all?found.length:10).map(card).join('');
  $('more').hidden=all||found.length<=10;$('more').textContent='Show all '+found.length+' places';
  const names=saved.map(id=>places.find(p=>p.id===id)?.name).filter(Boolean);
- $('short').innerHTML=names.length?'<div class="card"><b>Shortlist:</b> '+names.map(esc).join(', ')+' <button id="share" class="savebtn">Copy link</button></div>':'';}
+ $('short').innerHTML=names.length?'<article><b>Shortlist:</b> '+names.map(esc).join(', ')+'<br><button id="share" class="savebtn">Copy link</button></article>':'';}
 $('month').innerHTML='<option value="">Any month</option>'+[...Array(12)].map((_,i)=>'<option value="'+i+'">'+new Date(2027,i).toLocaleString('en',{month:'long'})+'</option>').join('');
 $('from').innerHTML=Object.keys(CITIES).map(c=>'<option value="'+c+'">'+(c||'From anywhere')+'</option>').join('');
 $('sliders').innerHTML=Object.entries(KEYS).map(([k,n])=>'<label>'+n+'<input type="range" min="0" max="5" value="0" data-w="'+k+'"></label>').join('');
@@ -62,7 +63,6 @@ document.addEventListener('click',async e=>{const b=e.target.closest('button');i
  else if(b.id==='more')all=true;
  else if(b.id==='share'){const u=location.href.split('#')[0]+'#list='+saved.join(',');try{await navigator.clipboard.writeText(u);b.textContent='Link copied'}catch(err){prompt('Copy this link',u)}return;}
  else return; render();});
-$('q').addEventListener('input',()=>{all=false;render();});
-fetch('places.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{places=d;render();})
+fetch('places.json?v=23').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{places=d;render();})
  .catch(()=>{$('note').textContent='Places could not load. Reload.';});
 </script></body></html>
