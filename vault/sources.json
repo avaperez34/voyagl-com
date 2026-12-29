@@ -1,0 +1,184 @@
+{
+ "registry_version": "1.0",
+ "checked_at": "2026-12-29",
+ "rules": [
+  "Script-first, agent-last: bulk APIs only, 1 request per source where possible",
+  "Respect robots.txt and terms; 403/429 = stop that source for the day, no retry",
+  "No invented values: missing/blocked source = no receipt, recorded in daily-count blocked_sources",
+  "Third-party reviews are never scraped, cached or resold (live-on-tap only, separate layer)",
+  "Every receipt double-verified (verify.py) before counting; mismatches quarantined, never published as verified",
+  "Rankings never for sale"
+ ],
+ "sources": [
+  {
+   "id": "open-meteo",
+   "name": "Open-Meteo forecast API (live weather, 83 places in 1 multi-location request)",
+   "url": "https://api.open-meteo.com/v1/forecast",
+   "docs": "https://open-meteo.com/en/docs",
+   "tier": "live-api",
+   "cadence": "daily",
+   "fields": [
+    "temperature_2m",
+    "weather_code",
+    "wind_speed_10m",
+    "is_day"
+   ]
+  },
+  {
+   "id": "world-bank",
+   "name": "World Bank API (tourism arrivals/receipts, GDP per capita, population, inflation)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/{indicator}",
+   "docs": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392",
+   "tier": "official",
+   "cadence": "daily check, values annual",
+   "fields": [
+    "ST.INT.ARVL",
+    "ST.INT.RCPT.CD",
+    "NY.GDP.PCAP.CD",
+    "SP.POP.TOTL",
+    "FP.CPI.TOTL.ZG"
+   ]
+  },
+  {
+   "id": "fx-open",
+   "name": "ExchangeRate-API open access (daily FX, attribution required)",
+   "url": "https://open.er-api.com/v6/latest/EUR",
+   "docs": "https://www.exchangerate-api.com/docs/free",
+   "tier": "live-api",
+   "cadence": "daily",
+   "fields": [
+    "eur_fx_rate"
+   ]
+  },
+  {
+   "id": "gpi-2025",
+   "name": "Global Peace Index 2025 (Institute for Economics & Peace)",
+   "url": "https://www.visionofhumanity.org/maps/#/",
+   "tier": "authoritative",
+   "cadence": "annual, daily recheck of stored value",
+   "fields": [
+    "gpi_score",
+    "gpi_rank"
+   ]
+  },
+  {
+   "id": "gfci-37",
+   "name": "GFCI 37, Z/Yen (20 Mar 2025)",
+   "url": "https://www.longfinance.net/programmes/financial-centre-futures/global-financial-centres-index/",
+   "tier": "authoritative",
+   "cadence": "semi-annual, daily recheck",
+   "fields": [
+    "gfci_rank"
+   ]
+  },
+  {
+   "id": "wmo-normals",
+   "name": "WMO / national weather-service climate normals (sunshine, Jan/Jul highs)",
+   "url": "https://community.wmo.int/en/climate-normals",
+   "tier": "official",
+   "cadence": "normals period, daily recheck",
+   "fields": [
+    "sun_hours",
+    "jan_high_c",
+    "jul_high_c"
+   ]
+  },
+  {
+   "id": "govuk-advice",
+   "name": "GOV.UK foreign travel advice (safety orientation link)",
+   "url": "https://www.gov.uk/foreign-travel-advice",
+   "tier": "official",
+   "cadence": "daily link check in routine",
+   "fields": [
+    "safety_advice_link"
+   ]
+  },
+  {
+   "id": "voyagl-editorial",
+   "name": "Voyagl editorial tiers + visa/event summaries (named place anchored, criteria published)",
+   "url": "https://voyagl.com/methodology.html",
+   "tier": "editorial",
+   "cadence": "daily recheck, human review on change",
+   "fields": [
+    "preset scores",
+    "sub-scores",
+    "beach_place",
+    "nightlife_district",
+    "landmark",
+    "visa_summary",
+    "event",
+    "cost_index",
+    "currency"
+   ]
+  },
+  {
+   "id": "eurostat-hotels",
+   "name": "Eurostat tour_occ_ninat: nights spent in hotels (NACE I551), EU Voyagl countries",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tour_occ_ninat",
+   "tier": "official",
+   "cadence": "daily check, values annual",
+   "fields": [
+    "hotel_nights"
+   ]
+  },
+  {
+   "id": "world-bank-flights",
+   "name": "World Bank air transport passengers/departures (flight demand trend proxy, NOT ticket prices)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/IS.AIR.PSGR",
+   "tier": "official",
+   "cadence": "daily check, values annual",
+   "fields": [
+    "air_passengers",
+    "air_departures"
+   ]
+  },
+  {
+   "id": "world-bank-expat",
+   "name": "World Bank / UN DESA migrant stock, net migration, remittances (expat relocation trend)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/SM.POP.TOTL",
+   "tier": "official",
+   "cadence": "daily check, values annual/5-yearly",
+   "fields": [
+    "migrant_stock",
+    "migrant_stock_pct_pop",
+    "net_migration",
+    "remittances_pct_gdp"
+   ]
+  },
+  {
+   "id": "world-bank-insurance",
+   "name": "World Bank health expenditure / out-of-pocket / private share (insurance cost context trend, NOT quotes)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD",
+   "tier": "official",
+   "cadence": "daily check, values annual",
+   "fields": [
+    "health_expenditure_per_capita_usd",
+    "out_of_pocket_health_pct",
+    "private_health_expenditure_pct"
+   ]
+  },
+  {
+   "id": "candidate-price-feeds",
+   "name": "CANDIDATE ONLY (not collected, no receipts): flight/hotel/insurance sample prices need licensed partner API keys (Amadeus/Travelpayouts, hotel affiliate feed, travel-insurance partner). Scraping quote forms is not done; no invented prices. Sample specification ready: flight route Paris->place + London->place, economy return, dates +30/+60d; hotel 3-star/5-star sample, 2 guests, +30d weekend; insurance ages 30/50/70, 14-day trip, medical+trip cover. Each future sample receipt must carry route/property/profile + sample date + source.",
+   "url": "https://voyagl.com/vault.html",
+   "tier": "editorial",
+   "cadence": "pending partner keys",
+   "fields": []
+  },
+  {
+   "id": "candidate-private-jet",
+   "name": "CANDIDATE ONLY (not collected): private jet charter cost/hour + route samples need licensed broker/partner feed (e.g. charter marketplace API). Published broker hourly ranges are marketing samples, not verified quotes \u2014 not scraped, not invented. Sample specification ready: routes Paris-Dubai, London-Dubai, Paris-Nice, Dubai-Maldives, New York-Miami; aircraft light/midsize/heavy; cost per hour + route total, empty-leg labelled separately, sample date + source on every receipt. Trend proxy collected now: World Bank air departures/passengers.",
+   "url": "https://voyagl.com/vault.html",
+   "tier": "editorial",
+   "cadence": "pending partner feed",
+   "fields": []
+  }
+ ],
+ "sample_price_profiles": {
+  "flights": "Paris->place and London->place, economy return, +30d and +60d, labelled route/date/sample",
+  "hotels": "3-star and 5-star sample property in place, 2 guests, +30d weekend, labelled property/date/sample",
+  "insurance": "ages 30/50/70, situations: 14-day holiday, 90-day nomad, expat annual; destination country; labelled age/situation/date/sample",
+  "status": "NOT COLLECTED until licensed partner API keys; proxy trends collected instead; zero invented prices",
+  "private_jet": "routes Paris-Dubai/London-Dubai/Paris-Nice/Dubai-Maldives/New York-Miami, light/midsize/heavy, EUR/hour + route total, empty-leg separate, labelled route/aircraft/date/sample; NOT COLLECTED until licensed feed"
+ }
+}
