@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Voyagl: where to go now</title><meta name="description" content="Voyagl scores 83 cities and touristic places for sun, bars, peace, business, beach, budget and culture. Transparent methodology, no invented ratings."><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/logo.svg"><meta property="og:image" content="https://voyagl.com/assets/logo.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://voyagl.com/assets/logo.svg"><link rel="stylesheet" href="assets/style.css?v=23"></head><body><main>
-<header class="top"><img src="assets/logo.svg" alt=""><b class="brand">VOYAGL</b><a class="btn" href="compare.html">Compare</a><a class="btn" href="vault.html">🏦 Vault</a><a class="btn" href="premium.html">Premium</a></header>
+<header class="top"><img src="assets/logo.svg" alt="Voyagl parrot logo"><b class="brand">VOYAGL</b><a class="btn" href="compare.html">Compare</a><a class="btn" href="vault.html">🏦 Vault</a><a class="btn" href="premium.html">Premium</a></header>
 <h1>Where to go <span>now?</span></h1>
 <p class="soft">One transparent score for 83 places. Pick your kind of trip.</p>
 <div class="row" id="modes">
@@ -44,15 +44,15 @@ function card(p,i){const s=score(p);
  +'<details><summary>Why this score</summary><p>'+why+'</p><p>'+esc(p.landmark)+'</p>'+(p.downside?'<p>Downside: '+esc(p.downside)+'</p>':'')+'</details>'
  +'<div class="row"><button class="savebtn" data-save="'+esc(p.id)+'" aria-pressed="'+saved.includes(p.id)+'">'+(saved.includes(p.id)?'Saved':'Save')+'</button>'+links+'</div>'
  +(links?'<small>We may earn a commission. It never changes rankings.</small>':'')+'</article>';}
-function render(){const q=$('q').value.toLowerCase();
- const found=places.filter(p=>(p.name+' '+p.country).toLowerCase().includes(q)).sort((a,b)=>score(b)-score(a));
+function render(){const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');const q=norm($('q').value);
+ const found=places.filter(p=>norm(p.name+' '+p.country).includes(q)).sort((a,b)=>score(b)-score(a));
  const custom=Object.values(weights).some(v=>v>0);
  $('title').textContent=custom?'Top for your priorities':'Top for '+MODES[preset][1];
  $('note').textContent=!found.length?'No match. Try another name.':($('month').value!==''?'Month score blends preset with that month’s climate comfort.':'');
  document.querySelectorAll('#modes button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===preset&&!custom));
  $('list').innerHTML=found.slice(0,all?found.length:10).map(card).join('');
  $('more').hidden=all||found.length<=10;$('more').textContent='Show all '+found.length+' places';
- const names=saved.map(id=>places.find(p=>p.id===id)?.name).filter(Boolean);
+ saved=[...new Set(saved)].filter(id=>places.some(p=>p.id===id)).slice(0,3);const names=saved.map(id=>places.find(p=>p.id===id)?.name).filter(Boolean);
  $('short').innerHTML=names.length?'<article><b>Shortlist:</b> '+names.map(esc).join(', ')+'<br><button id="share" class="savebtn">Copy link</button></article>':'';}
 $('month').innerHTML='<option value="">Any month</option>'+[...Array(12)].map((_,i)=>'<option value="'+i+'">'+new Date(2027,i).toLocaleString('en',{month:'long'})+'</option>').join('');
 $('from').innerHTML=Object.keys(CITIES).map(c=>'<option value="'+c+'">'+(c||'From anywhere')+'</option>').join('');

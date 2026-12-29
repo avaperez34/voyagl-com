@@ -338,10 +338,10 @@
   }
  ],
  "price_feeds": {
-  "flights_prices": "NOT COLLECTED — no licensed feed/API key yet; air passenger/departure demand trends collected instead; live search links only, zero invented prices. Sample spec: Paris/London->place economy return +30/+60d, labelled route/date.",
-  "hotel_prices": "NOT COLLECTED — no licensed feed yet; Eurostat hotel-nights + World Bank tourism receipts trends collected. Sample spec: 3-star/5-star, 2 guests, +30d weekend, labelled property/date.",
-  "insurance_quotes": "NOT COLLECTED — no partner quote API; World Bank health-expenditure/out-of-pocket/private-share trends collected. Sample spec: ages 30/50/70 x 14-day holiday/90-day nomad/expat annual, labelled age/situation/date.",
-  "private_jet_costs": "NOT COLLECTED — no licensed charter feed; broker marketing ranges not scraped/invented. Sample spec: Paris-Dubai/London-Dubai/Paris-Nice/Dubai-Maldives/New York-Miami, light/midsize/heavy, cost/hour + route total, empty-leg separate, labelled route/aircraft/date. Trend proxy: air departures/passengers."
+  "flights_prices": "NOT COLLECTED \u2014 no licensed feed/API key yet; air passenger/departure demand trends collected instead; live search links only, zero invented prices. Sample spec: Paris/London->place economy return +30/+60d, labelled route/date.",
+  "hotel_prices": "NOT COLLECTED \u2014 no licensed feed yet; Eurostat hotel-nights + World Bank tourism receipts trends collected. Sample spec: 3-star/5-star, 2 guests, +30d weekend, labelled property/date.",
+  "insurance_quotes": "NOT COLLECTED \u2014 no partner quote API; World Bank health-expenditure/out-of-pocket/private-share trends collected. Sample spec: ages 30/50/70 x 14-day holiday/90-day nomad/expat annual, labelled age/situation/date.",
+  "private_jet_costs": "NOT COLLECTED \u2014 no licensed charter feed; broker marketing ranges not scraped/invented. Sample spec: Paris-Dubai/London-Dubai/Paris-Nice/Dubai-Maldives/New York-Miami, light/midsize/heavy, cost/hour + route total, empty-leg separate, labelled route/aircraft/date. Trend proxy: air departures/passengers."
  },
- "routine": "Daily GitHub Actions voyagl-vault-daily (script-first, ~7 bulk requests, 403/429 stop, double-verify + quarantine)"
+ "routine": "Daily script-first collector (GitHub Actions workflow pending repo permission; bulk requests, 403/429 stop, double-verify + quarantine)"
 }

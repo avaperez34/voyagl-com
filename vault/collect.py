@@ -73,7 +73,7 @@ def get_json(source_id, url):
             blocked.append({"source": source_id, "reason": f"HTTP {e.code}"})
         return None
     except Exception as e:
-        blocked.append({"source": source_id, "reason": f"fetch failed: {type(e).__name__}"})
+        fetched.append({"source": source_id, "status": f"error:{type(e).__name__}", "url": url})
         return None
 
 def receipt(place_id, place, country, lat, lon, category, field, value, unit,
@@ -310,7 +310,7 @@ def main():
         "hotel_prices":"NOT COLLECTED — no licensed feed yet; Eurostat hotel-nights + World Bank tourism receipts trends collected. Sample spec: 3-star/5-star, 2 guests, +30d weekend, labelled property/date.",
         "private_jet_costs":"NOT COLLECTED — no licensed charter feed; broker marketing ranges not scraped/invented. Sample spec: Paris-Dubai/London-Dubai/Paris-Nice/Dubai-Maldives/New York-Miami, light/midsize/heavy, cost/hour + route total, empty-leg separate, labelled route/aircraft/date. Trend proxy: air departures/passengers.",
         "insurance_quotes":"NOT COLLECTED — no partner quote API; World Bank health-expenditure/out-of-pocket/private-share trends collected. Sample spec: ages 30/50/70 x 14-day holiday/90-day nomad/expat annual, labelled age/situation/date."},
-        "routine": "Daily GitHub Actions voyagl-vault-daily (script-first, ~7 bulk requests, 403/429 stop, double-verify + quarantine)",
+        "routine": "Daily script-first collector (GitHub Actions workflow pending repo permission; bulk requests, 403/429 stop, double-verify + quarantine)",
     }
     with open(os.path.join(BASE, "daily-count.json"), "w") as f:
         json.dump(count, f, indent=1, ensure_ascii=False)

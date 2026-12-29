@@ -1,13 +1,13 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Methodology — Voyagl</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/logo.svg"><meta property="og:image" content="https://voyagl.com/assets/logo.svg"><link rel="stylesheet" href="assets/style.css?v=23"></head><body><main><header class="top"><img src="assets/logo.svg" alt=""><b class="brand">VOYAGL</b><a class="btn" href="compare.html">Compare</a><a class="btn" href="vault.html">🏦 Vault</a><a class="btn" href="premium.html">Premium</a></header><main><h1>Methodology</h1><pre style="white-space:pre-wrap;line-height:1.6;color:#d7e7f5"># Voyagl scoring methodology v1 (English, checked 2026-12-29)
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Methodology — Voyagl</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/logo.svg"><meta property="og:image" content="https://voyagl.com/assets/logo.svg"><link rel="stylesheet" href="assets/style.css?v=23"></head><body><main><header class="top"><img src="assets/logo.svg" alt="Voyagl parrot logo"><b class="brand">VOYAGL</b><a class="btn" href="compare.html">Compare</a><a class="btn" href="vault.html">🏦 Vault</a><a class="btn" href="premium.html">Premium</a></header><h1>Methodology</h1><pre style="white-space:pre-wrap;line-height:1.6;color:#d7e7f5"># Voyagl scoring methodology v1 (English, checked 2026-12-29)
 
 **Question Voyagl answers:** &quot;What is the best place to go now — for a sunbath, good bars, and peace?&quot; (and business / beach / budget / culture variants). No existing app combines these transparently; Voyagl does, with every input sourced or labelled editorial.
 
 ## Cities
-44 major cities / touristic places worldwide (`data/cities.json`, source `data/cities.py`). Each record: city, country, coordinates, sunshine, Jan/Jul highs, peace, business, cost, tiers, and three named real places (beach/waterfront, nightlife district, landmark) located in that city — or explicitly labelled when outside it.
+83 major cities / touristic places worldwide (`data/cities.json`, source `data/cities.py`). Each record: city, country, coordinates, sunshine, Jan/Jul highs, peace, business, cost, tiers, and three named real places (beach/waterfront, nightlife district, landmark) located in that city — or explicitly labelled when outside it.
 
 ## Sub-scores (0–10)
 - **Climate** = 55% sunshine (annual sunshine hours, WMO/national weather-service climate normals; 3,800h → 10) + 45% temperature comfort for the current month (interpolated Jan/Jul average highs, 27°C ideal). December therefore correctly favours southern-hemisphere summer (Sydney, Cape Town) and warm Gulf/Florida cities.
-- **Peace &amp; safety** = Global Peace Index 2025 country score (Institute for Economics &amp; Peace, June 2025), mapped 1.0→10, 3.2→0. Country-level, neutral wording. Voyagl never labels a place &quot;war/no war&quot; itself; it shows the sourced index and rank. Examples verified: Iceland 1.095 (#1), Ireland 1.260 (#2), New Zealand 1.282 (#3), Qatar 1.593 (#27), UAE 1.812 (#53), USA 2.443 (#128).
+- **Peace &amp; safety** = Global Peace Index 2025 country score (Institute for Economics &amp; Peace, June 2025), mapped 1.0→10, 3.2→0. Country-level, neutral wording. Voyagl never labels a place &quot;war/no war&quot; itself; it shows the sourced index and rank. Examples verified: Iceland 1.095 (#1), Ireland 1.260 (#2), New Zealand 1.282 (#3), Qatar 1.593 (#27), UAE 1.812 (=52, tied with Albania; IEP poster lists UAE 53rd sequentially), USA 2.443 (#128).
 - **Business** = GFCI 37 (Z/Yen, 20 Mar 2025) financial-centre rank where ranked (New York 1, London 2, Hong Kong 3, Singapore 4, Dubai 12…), mapped 10 − 0.12×rank. Cities not in the ranked list used get a **neutral-low 4.5, explicitly labelled** in-app — never an invented rank.
 - **Value** = cost-of-living index approx. 2025 (NYC=100), cheaper scores higher. Labelled approximate.
 - **Beach / Nightlife &amp; bars / Culture** = Voyagl **editorial tiers 0–10** with criteria: beach = in-city swimmable beach quality + season length; nightlife = density/quality of named bar districts + late-night culture; culture = museums/heritage/food scene depth. Each tier is anchored to a named, verifiable place in that city. These are **not user ratings and not reviews** — no invented stars, ever. Licensed review data (e.g. Google Places) is a later, paid layer.
@@ -19,7 +19,7 @@
 - Budget explorer: value .35, culture .25, nightlife .20, climate .20
 - Culture + Food scene: culture .45, nightlife .25, peace .15, value .15
 
-## December 2026 results (computed, not hand-picked)
+## December 2026 results, v1 44-place set (computed, not hand-picked; see v1.1 top below for 83)
 - Sunbath + Bars + Peace: **Dubai 8.4, Sydney 8.3, Miami 7.8, Denpasar (Bali) 7.8, Cape Town 7.6**
 - Business: Singapore 8.0, Dubai 7.7, London 7.5, Hong Kong 7.4
 - Beach: Denpasar (Bali) 8.4, Dubai/Muscat/Sydney 8.2
@@ -27,7 +27,7 @@
 - Culture: Barcelona/Madrid 9.0, Berlin/Tokyo 8.8
 
 ## Accuracy rules (the Dubai/Abu Dhabi lesson)
-1. City, country and coordinates checked per record; automated bounding-box test per country (`build.py`) — **44/44 pass, 0 errors**.
+1. City, country and coordinates checked per record; automated bounding-box test per country (`build.py`) — **83/83 pass, 0 errors**.
 2. Dubai and Abu Dhabi are separate records with distinct coordinates (25.20,55.27 vs 24.45,54.38); landmarks assigned to the correct emirate/city.
 3. Famous near-miss traps explicitly labelled in data: Giza pyramids are in **Giza, not Cairo**; Haeundae Beach is in **Busan, not Seoul**; Pattaya is a **separate city from Bangkok**; South Beach is in **Miami Beach (metro Miami)**; Ostia/Vouliagmeni/Carcavelos/Zandvoort labelled as outside their capitals.
 4. Inland cities say so (&quot;No sea beach — inland capital&quot;) instead of borrowing a coast.
@@ -37,7 +37,7 @@
 - Peace is country-level (city crime data not yet licensed/standardised).
 - Cost index approximate; sunshine normals periods differ by country (WMO caveat).
 - Editorial tiers are judgement with criteria, open to challenge — that is why criteria + named places are published.
-- No live weather/flight prices yet; &quot;now&quot; = current month climate, not today&#x27;s forecast. Next: Open-Meteo live layer, more cities, voyagl.com website, iOS.
+- No invented flight prices (external live search only). Live weather is Open-Meteo on place pages/app when opened; if that source is unavailable/rate-limited, climate normals still apply. iOS is a later phase.
 
 ## v1.1 expansion (2026-12-29)
 83 places (44 + 39 added): Jakarta plus touristic places/islands/small gems — Stone Town (Zanzibar), Male (Maldives), Victoria/Mahe (Seychelles), Grand Baie (Mauritius), Fira/Santorini, Ibiza Town, Tulum, Patong/Phuket, Chaweng/Koh Samui, Panaji/Goa, Galle, Gili Trawangan, Nadi (Fiji), Santa Maria/Sal (Cape Verde), Funchal/Madeira, Santa Cruz de Tenerife, Limassol, Valletta, Dubrovnik, Kotor, Sarande, Batumi, Essaouira, Sharm El Sheikh, Aqaba, Salalah, Duong Dong/Phu Quoc, El Nido/Palawan, Queenstown, Byron Bay, Punta Cana, Montego Bay, Tamarindo, Cartagena, Cusco, Ushuaia, San Pedro de Atacama, Mombasa.
