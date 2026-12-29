@@ -1,0 +1,125 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Voyagl Golden Vault receipt",
+ "type": "object",
+ "required": [
+  "receipt_id",
+  "place_id",
+  "place",
+  "country",
+  "category",
+  "field",
+  "value",
+  "source",
+  "source_url",
+  "source_tier",
+  "checked_at",
+  "method",
+  "confidence",
+  "change_type"
+ ],
+ "properties": {
+  "receipt_id": {
+   "type": "string"
+  },
+  "place_id": {
+   "type": "string"
+  },
+  "place": {
+   "type": "string"
+  },
+  "country": {
+   "type": "string"
+  },
+  "lat": {
+   "type": [
+    "number",
+    "null"
+   ]
+  },
+  "lon": {
+   "type": [
+    "number",
+    "null"
+   ]
+  },
+  "category": {
+   "enum": [
+    "score",
+    "climate",
+    "peace",
+    "business",
+    "cost",
+    "named-place",
+    "visa",
+    "event",
+    "weather-live",
+    "fx",
+    "tourism-trend",
+    "economy-trend",
+    "flight-trend",
+    "hotel-trend",
+    "expat-trend",
+    "insurance-trend"
+   ]
+  },
+  "field": {
+   "type": "string"
+  },
+  "value": {},
+  "unit": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "source": {
+   "type": "string"
+  },
+  "source_url": {
+   "type": "string",
+   "format": "uri"
+  },
+  "source_tier": {
+   "enum": [
+    "official",
+    "authoritative",
+    "live-api",
+    "editorial"
+   ]
+  },
+  "checked_at": {
+   "type": "string",
+   "format": "date"
+  },
+  "value_date": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "method": {
+   "type": "string"
+  },
+  "confidence": {
+   "enum": [
+    "high",
+    "medium",
+    "labelled-approximate"
+   ]
+  },
+  "previous_value": {},
+  "change": {},
+  "change_type": {
+   "enum": [
+    "new",
+    "changed",
+    "unchanged"
+   ]
+  },
+  "creator": {
+   "const": "voyagl-collector-1"
+  }
+ },
+ "additionalProperties": true
+}
