@@ -1,0 +1,2990 @@
+[
+ {
+  "id": "dubai",
+  "name": "Dubai",
+  "country": "United Arab Emirates",
+  "lat": 25.2,
+  "lon": 55.27,
+  "scores": {
+   "sun": 8.4,
+   "business": 7.7,
+   "beach": 8.2,
+   "budget": 7.0,
+   "culture": 7.1
+  },
+  "sub": {
+   "sun": 9.1,
+   "bars": 9,
+   "peace": 6.3,
+   "budget": 4.8
+  },
+  "months": [
+   8.8,
+   9.1,
+   9.2,
+   8.1,
+   7.0,
+   6.2,
+   5.9,
+   6.2,
+   7.0,
+   8.1,
+   9.2,
+   9.1
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 4.8/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Burj Khalifa (in Dubai)"
+ },
+ {
+  "id": "abu-dhabi",
+  "name": "Abu Dhabi",
+  "country": "United Arab Emirates",
+  "lat": 24.45,
+  "lon": 54.38,
+  "scores": {
+   "sun": 7.5,
+   "business": 6.4,
+   "beach": 7.8,
+   "budget": 6.6,
+   "culture": 6.4
+  },
+  "sub": {
+   "sun": 9.0,
+   "bars": 6,
+   "peace": 6.3,
+   "budget": 5.2
+  },
+  "months": [
+   8.7,
+   9.0,
+   9.0,
+   7.9,
+   6.8,
+   6.0,
+   5.7,
+   6.0,
+   6.8,
+   7.9,
+   9.0,
+   9.0
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 5.2/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Sheikh Zayed Grand Mosque (in Abu Dhabi)"
+ },
+ {
+  "id": "doha",
+  "name": "Doha",
+  "country": "Qatar",
+  "lat": 25.29,
+  "lon": 51.53,
+  "scores": {
+   "sun": 7.0,
+   "business": 6.0,
+   "beach": 7.4,
+   "budget": 6.2,
+   "culture": 6.1
+  },
+  "sub": {
+   "sun": 8.5,
+   "bars": 4,
+   "peace": 7.3,
+   "budget": 5.6
+  },
+  "months": [
+   8.2,
+   8.5,
+   9.4,
+   8.2,
+   6.9,
+   6.0,
+   5.7,
+   6.0,
+   6.9,
+   8.2,
+   9.4,
+   8.5
+  ],
+  "downside": "Weakest Voyagl sub-score: bars/nightlife 4/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Museum of Islamic Art (in Doha)"
+ },
+ {
+  "id": "riyadh",
+  "name": "Riyadh",
+  "country": "Saudi Arabia",
+  "lat": 24.71,
+  "lon": 46.68,
+  "scores": {
+   "sun": 4.8,
+   "business": 5.6,
+   "beach": 4.4,
+   "budget": 6.2,
+   "culture": 5.3
+  },
+  "sub": {
+   "sun": 8.2,
+   "bars": 3,
+   "peace": 5.3,
+   "budget": 6.9
+  },
+  "months": [
+   7.8,
+   8.2,
+   9.2,
+   8.0,
+   6.7,
+   5.7,
+   5.3,
+   5.7,
+   6.7,
+   8.0,
+   9.2,
+   8.2
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 0/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Kingdom Centre (in Riyadh)"
+ },
+ {
+  "id": "muscat",
+  "name": "Muscat",
+  "country": "Oman",
+  "lat": 23.59,
+  "lon": 58.41,
+  "scores": {
+   "sun": 7.3,
+   "business": 6.2,
+   "beach": 8.2,
+   "budget": 6.9,
+   "culture": 6.2
+  },
+  "sub": {
+   "sun": 9.3,
+   "bars": 4,
+   "peace": 6.6,
+   "budget": 7.2
+  },
+  "months": [
+   9.1,
+   9.3,
+   9.1,
+   8.2,
+   7.3,
+   6.6,
+   6.3,
+   6.6,
+   7.3,
+   8.2,
+   9.1,
+   9.3
+  ],
+  "downside": "Weakest Voyagl sub-score: bars/nightlife 4/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Sultan Qaboos Grand Mosque (in Muscat)"
+ },
+ {
+  "id": "istanbul",
+  "name": "Istanbul",
+  "country": "T\u00fcrkiye",
+  "lat": 41.01,
+  "lon": 28.98,
+  "scores": {
+   "sun": 4.5,
+   "business": 4.7,
+   "beach": 4.3,
+   "budget": 7.9,
+   "culture": 8.2
+  },
+  "sub": {
+   "sun": 3.7,
+   "bars": 9,
+   "peace": 1.6,
+   "budget": 8.1
+  },
+  "months": [
+   3.4,
+   3.7,
+   4.6,
+   5.8,
+   7.1,
+   7.7,
+   7.3,
+   7.7,
+   7.1,
+   5.8,
+   4.6,
+   3.7
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 1.6/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Hagia Sophia (in Istanbul)"
+ },
+ {
+  "id": "tel-aviv",
+  "name": "Tel Aviv",
+  "country": "Israel",
+  "lat": 32.08,
+  "lon": 34.78,
+  "scores": {
+   "sun": 6.3,
+   "business": 4.3,
+   "beach": 6.5,
+   "budget": 6.3,
+   "culture": 6.4
+  },
+  "sub": {
+   "sun": 7.3,
+   "bars": 9,
+   "peace": 0.4,
+   "budget": 3.1
+  },
+  "months": [
+   7.0,
+   7.3,
+   7.9,
+   8.7,
+   9.1,
+   8.5,
+   8.3,
+   8.5,
+   9.1,
+   8.7,
+   7.9,
+   7.3
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 0.4/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Jaffa Old City (in Tel Aviv-Yafo)"
+ },
+ {
+  "id": "beirut",
+  "name": "Beirut",
+  "country": "Lebanon",
+  "lat": 33.89,
+  "lon": 35.5,
+  "scores": {
+   "sun": 5.9,
+   "business": 5.0,
+   "beach": 5.8,
+   "budget": 7.5,
+   "culture": 7.2
+  },
+  "sub": {
+   "sun": 6.6,
+   "bars": 9,
+   "peace": 2.4,
+   "budget": 6.9
+  },
+  "months": [
+   6.4,
+   6.6,
+   7.2,
+   8.1,
+   8.7,
+   8.1,
+   7.9,
+   8.1,
+   8.7,
+   8.1,
+   7.2,
+   6.6
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 2.4/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Corniche Beirut (in Beirut)"
+ },
+ {
+  "id": "athens",
+  "name": "Athens",
+  "country": "Greece",
+  "lat": 37.98,
+  "lon": 23.73,
+  "scores": {
+   "sun": 6.6,
+   "business": 5.9,
+   "beach": 6.1,
+   "budget": 7.9,
+   "culture": 8.8
+  },
+  "sub": {
+   "sun": 5.7,
+   "bars": 9,
+   "peace": 6.5,
+   "budget": 6.9
+  },
+  "months": [
+   5.3,
+   5.7,
+   6.6,
+   7.8,
+   8.1,
+   7.2,
+   6.8,
+   7.2,
+   8.1,
+   7.8,
+   6.6,
+   5.7
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 6/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Acropolis (in Athens)"
+ },
+ {
+  "id": "lisbon",
+  "name": "Lisbon",
+  "country": "Portugal",
+  "lat": 38.72,
+  "lon": -9.14,
+  "scores": {
+   "sun": 7.3,
+   "business": 6.1,
+   "beach": 6.7,
+   "budget": 7.5,
+   "culture": 8.5
+  },
+  "sub": {
+   "sun": 5.7,
+   "bars": 9,
+   "peace": 8.3,
+   "budget": 6.5
+  },
+  "months": [
+   5.5,
+   5.7,
+   6.3,
+   7.1,
+   7.9,
+   8.5,
+   8.2,
+   8.5,
+   7.9,
+   7.1,
+   6.3,
+   5.7
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 6.5/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Belem Tower (in Lisbon)"
+ },
+ {
+  "id": "barcelona",
+  "name": "Barcelona",
+  "country": "Spain",
+  "lat": 41.39,
+  "lon": 2.17,
+  "scores": {
+   "sun": 7.5,
+   "business": 5.9,
+   "beach": 7.2,
+   "budget": 7.7,
+   "culture": 9.0
+  },
+  "sub": {
+   "sun": 5.3,
+   "bars": 10,
+   "peace": 7.4,
+   "budget": 6.0
+  },
+  "months": [
+   5.0,
+   5.3,
+   6.0,
+   6.9,
+   7.8,
+   8.0,
+   7.8,
+   8.0,
+   7.8,
+   6.9,
+   6.0,
+   5.3
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 6.0/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Sagrada Familia (in Barcelona)"
+ },
+ {
+  "id": "madrid",
+  "name": "Madrid",
+  "country": "Spain",
+  "lat": 40.42,
+  "lon": -3.7,
+  "scores": {
+   "sun": 5.9,
+   "business": 5.8,
+   "beach": 4.2,
+   "budget": 7.6,
+   "culture": 9.0
+  },
+  "sub": {
+   "sun": 4.7,
+   "bars": 10,
+   "peace": 7.4,
+   "budget": 6.2
+  },
+  "months": [
+   4.3,
+   4.7,
+   5.7,
+   7.1,
+   8.4,
+   7.4,
+   7.0,
+   7.4,
+   8.4,
+   7.1,
+   5.7,
+   4.7
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 2/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Prado Museum (in Madrid)"
+ },
+ {
+  "id": "paris",
+  "name": "Paris",
+  "country": "France",
+  "lat": 48.86,
+  "lon": 2.35,
+  "scores": {
+   "sun": 4.6,
+   "business": 6.5,
+   "beach": 2.9,
+   "budget": 6.4,
+   "culture": 8.4
+  },
+  "sub": {
+   "sun": 2.4,
+   "bars": 10,
+   "peace": 5.6,
+   "budget": 4.0
+  },
+  "months": [
+   2.4,
+   2.4,
+   3.1,
+   4.2,
+   5.3,
+   6.1,
+   6.4,
+   6.1,
+   5.3,
+   4.2,
+   3.1,
+   2.4
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 2/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Eiffel Tower (in Paris)"
+ },
+ {
+  "id": "london",
+  "name": "London",
+  "country": "United Kingdom",
+  "lat": 51.51,
+  "lon": -0.13,
+  "scores": {
+   "sun": 5.0,
+   "business": 7.5,
+   "beach": 3.1,
+   "budget": 6.2,
+   "culture": 8.6
+  },
+  "sub": {
+   "sun": 2.4,
+   "bars": 10,
+   "peace": 7.1,
+   "budget": 3.5
+  },
+  "months": [
+   2.4,
+   2.4,
+   3.2,
+   4.1,
+   5.1,
+   5.9,
+   6.1,
+   5.9,
+   5.1,
+   4.1,
+   3.2,
+   2.4
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 2/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "British Museum (in London)"
+ },
+ {
+  "id": "rome",
+  "name": "Rome",
+  "country": "Italy",
+  "lat": 41.9,
+  "lon": 12.5,
+  "scores": {
+   "sun": 6.1,
+   "business": 5.7,
+   "beach": 5.3,
+   "budget": 7.0,
+   "culture": 8.4
+  },
+  "sub": {
+   "sun": 4.9,
+   "bars": 8,
+   "peace": 7.0,
+   "budget": 5.6
+  },
+  "months": [
+   4.6,
+   4.9,
+   5.8,
+   7.0,
+   8.0,
+   7.2,
+   6.8,
+   7.2,
+   8.0,
+   7.0,
+   5.8,
+   4.9
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 5/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Colosseum (in Rome)"
+ },
+ {
+  "id": "amsterdam",
+  "name": "Amsterdam",
+  "country": "Netherlands",
+  "lat": 52.37,
+  "lon": 4.9,
+  "scores": {
+   "sun": 5.4,
+   "business": 6.7,
+   "beach": 4.0,
+   "budget": 5.9,
+   "culture": 8.0
+  },
+  "sub": {
+   "sun": 2.4,
+   "bars": 9,
+   "peace": 7.8,
+   "budget": 3.8
+  },
+  "months": [
+   2.4,
+   2.4,
+   2.8,
+   3.8,
+   4.9,
+   5.6,
+   5.9,
+   5.6,
+   4.9,
+   3.8,
+   2.8,
+   2.4
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 3.8/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Rijksmuseum (in Amsterdam)"
+ },
+ {
+  "id": "berlin",
+  "name": "Berlin",
+  "country": "Germany",
+  "lat": 52.52,
+  "lon": 13.4,
+  "scores": {
+   "sun": 5.3,
+   "business": 5.4,
+   "beach": 3.7,
+   "budget": 6.8,
+   "culture": 8.9
+  },
+  "sub": {
+   "sun": 2.4,
+   "bars": 10,
+   "peace": 7.6,
+   "budget": 5.2
+  },
+  "months": [
+   2.4,
+   2.4,
+   2.5,
+   3.8,
+   5.1,
+   6.0,
+   6.4,
+   6.0,
+   5.1,
+   3.8,
+   2.5,
+   2.4
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 3/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Brandenburg Gate (in Berlin)"
+ },
+ {
+  "id": "vienna",
+  "name": "Vienna",
+  "country": "Austria",
+  "lat": 48.21,
+  "lon": 16.37,
+  "scores": {
+   "sun": 5.4,
+   "business": 5.7,
+   "beach": 4.0,
+   "budget": 6.4,
+   "culture": 8.6
+  },
+  "sub": {
+   "sun": 2.8,
+   "bars": 8,
+   "peace": 8.7,
+   "budget": 5.0
+  },
+  "months": [
+   2.8,
+   2.8,
+   3.0,
+   4.5,
+   6.0,
+   7.1,
+   7.0,
+   7.1,
+   6.0,
+   4.5,
+   3.0,
+   2.8
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 3/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "St Stephen's Cathedral (in Vienna)"
+ },
+ {
+  "id": "reykjavik",
+  "name": "Reykjavik",
+  "country": "Iceland",
+  "lat": 64.15,
+  "lon": -21.94,
+  "scores": {
+   "sun": 4.9,
+   "business": 5.1,
+   "beach": 3.1,
+   "budget": 4.2,
+   "culture": 6.6
+  },
+  "sub": {
+   "sun": 1.9,
+   "bars": 7,
+   "peace": 9.6,
+   "budget": 1.9
+  },
+  "months": [
+   1.9,
+   1.9,
+   1.9,
+   1.9,
+   2.5,
+   3.0,
+   3.2,
+   3.0,
+   2.5,
+   1.9,
+   1.9,
+   1.9
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 1.9/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Hallgrimskirkja (in Reykjavik)"
+ },
+ {
+  "id": "dublin",
+  "name": "Dublin",
+  "country": "Ireland",
+  "lat": 53.35,
+  "lon": -6.26,
+  "scores": {
+   "sun": 5.5,
+   "business": 6.9,
+   "beach": 4.0,
+   "budget": 5.3,
+   "culture": 7.6
+  },
+  "sub": {
+   "sun": 2.1,
+   "bars": 9,
+   "peace": 8.8,
+   "budget": 3.1
+  },
+  "months": [
+   2.1,
+   2.1,
+   2.6,
+   3.4,
+   4.1,
+   4.7,
+   4.9,
+   4.7,
+   4.1,
+   3.4,
+   2.6,
+   2.1
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 3.1/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Trinity College (in Dublin)"
+ },
+ {
+  "id": "new-york",
+  "name": "New York",
+  "country": "United States",
+  "lat": 40.71,
+  "lon": -74.01,
+  "scores": {
+   "sun": 5.3,
+   "business": 6.8,
+   "beach": 4.3,
+   "budget": 5.7,
+   "culture": 7.7
+  },
+  "sub": {
+   "sun": 3.7,
+   "bars": 10,
+   "peace": 3.4,
+   "budget": 1.2
+  },
+  "months": [
+   3.7,
+   3.7,
+   4.0,
+   5.6,
+   7.1,
+   8.1,
+   7.7,
+   8.1,
+   7.1,
+   5.6,
+   4.0,
+   3.7
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 1.2/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Central Park (in New York City)"
+ },
+ {
+  "id": "miami",
+  "name": "Miami",
+  "country": "United States",
+  "lat": 25.76,
+  "lon": -80.19,
+  "scores": {
+   "sun": 7.8,
+   "business": 5.1,
+   "beach": 7.8,
+   "budget": 6.8,
+   "culture": 7.1
+  },
+  "sub": {
+   "sun": 8.4,
+   "bars": 10,
+   "peace": 3.4,
+   "budget": 3.1
+  },
+  "months": [
+   8.3,
+   8.4,
+   8.8,
+   8.8,
+   8.3,
+   8.0,
+   7.8,
+   8.0,
+   8.3,
+   8.8,
+   8.8,
+   8.4
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 3.1/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Art Deco Historic District (in Miami Beach)"
+ },
+ {
+  "id": "los-angeles",
+  "name": "Los Angeles",
+  "country": "United States",
+  "lat": 34.05,
+  "lon": -118.24,
+  "scores": {
+   "sun": 7.1,
+   "business": 7.1,
+   "beach": 7.0,
+   "budget": 6.4,
+   "culture": 7.2
+  },
+  "sub": {
+   "sun": 7.6,
+   "bars": 9,
+   "peace": 3.4,
+   "budget": 2.5
+  },
+  "months": [
+   7.5,
+   7.6,
+   8.0,
+   8.6,
+   9.1,
+   8.9,
+   8.7,
+   8.9,
+   9.1,
+   8.6,
+   8.0,
+   7.6
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 2.5/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Griffith Observatory (in Los Angeles)"
+ },
+ {
+  "id": "las-vegas",
+  "name": "Las Vegas",
+  "country": "United States",
+  "lat": 36.17,
+  "lon": -115.14,
+  "scores": {
+   "sun": 5.6,
+   "business": 4.9,
+   "beach": 3.9,
+   "budget": 6.6,
+   "culture": 6.4
+  },
+  "sub": {
+   "sun": 7.2,
+   "bars": 10,
+   "peace": 3.4,
+   "budget": 4.8
+  },
+  "months": [
+   6.8,
+   7.2,
+   8.5,
+   9.9,
+   8.2,
+   7.0,
+   6.5,
+   7.0,
+   8.2,
+   9.9,
+   8.5,
+   7.2
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 1/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Bellagio Fountains (in Las Vegas)"
+ },
+ {
+  "id": "phoenix",
+  "name": "Phoenix",
+  "country": "United States",
+  "lat": 33.45,
+  "lon": -112.07,
+  "scores": {
+   "sun": 5.4,
+   "business": 5.1,
+   "beach": 4.4,
+   "budget": 6.4,
+   "culture": 5.7
+  },
+  "sub": {
+   "sun": 8.4,
+   "bars": 7,
+   "peace": 3.4,
+   "budget": 5.2
+  },
+  "months": [
+   8.0,
+   8.4,
+   9.4,
+   9.3,
+   7.9,
+   6.9,
+   6.5,
+   6.9,
+   7.9,
+   9.3,
+   9.4,
+   8.4
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 1/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Desert Botanical Garden (in Phoenix)"
+ },
+ {
+  "id": "honolulu",
+  "name": "Honolulu",
+  "country": "United States",
+  "lat": 21.31,
+  "lon": -157.86,
+  "scores": {
+   "sun": 7.3,
+   "business": 4.9,
+   "beach": 7.8,
+   "budget": 5.6,
+   "culture": 5.7
+  },
+  "sub": {
+   "sun": 8.8,
+   "bars": 7,
+   "peace": 3.4,
+   "budget": 1.9
+  },
+  "months": [
+   8.9,
+   8.8,
+   8.7,
+   8.4,
+   8.2,
+   8.0,
+   7.9,
+   8.0,
+   8.2,
+   8.4,
+   8.7,
+   8.8
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 1.9/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Diamond Head (in Honolulu)"
+ },
+ {
+  "id": "toronto",
+  "name": "Toronto",
+  "country": "Canada",
+  "lat": 43.65,
+  "lon": -79.38,
+  "scores": {
+   "sun": 5.8,
+   "business": 5.4,
+   "beach": 4.7,
+   "budget": 6.2,
+   "culture": 8.1
+  },
+  "sub": {
+   "sun": 3.0,
+   "bars": 9,
+   "peace": 7.8,
+   "budget": 4.4
+  },
+  "months": [
+   3.0,
+   3.0,
+   3.0,
+   4.1,
+   5.8,
+   7.0,
+   7.5,
+   7.0,
+   5.8,
+   4.1,
+   3.0,
+   3.0
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 4.4/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "CN Tower (in Toronto)"
+ },
+ {
+  "id": "mexico-city",
+  "name": "Mexico City",
+  "country": "Mexico",
+  "lat": 19.43,
+  "lon": -99.13,
+  "scores": {
+   "sun": 5.1,
+   "business": 5.4,
+   "beach": 4.0,
+   "budget": 8.3,
+   "culture": 8.3
+  },
+  "sub": {
+   "sun": 7.1,
+   "bars": 9,
+   "peace": 2.6,
+   "budget": 7.5
+  },
+  "months": [
+   7.0,
+   7.1,
+   7.2,
+   7.4,
+   7.6,
+   7.7,
+   7.8,
+   7.7,
+   7.6,
+   7.4,
+   7.2,
+   7.1
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 1/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Zocalo (in Mexico City)"
+ },
+ {
+  "id": "rio-de-janeiro",
+  "name": "Rio de Janeiro",
+  "country": "Brazil",
+  "lat": -22.91,
+  "lon": -43.17,
+  "scores": {
+   "sun": 7.1,
+   "business": 5.4,
+   "beach": 7.8,
+   "budget": 8.2,
+   "culture": 8.0
+  },
+  "sub": {
+   "sun": 7.2,
+   "bars": 9,
+   "peace": 3.3,
+   "budget": 7.8
+  },
+  "months": [
+   7.1,
+   7.2,
+   7.4,
+   7.7,
+   8.0,
+   7.9,
+   7.8,
+   7.9,
+   8.0,
+   7.7,
+   7.4,
+   7.2
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 3.3/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Christ the Redeemer (in Rio de Janeiro)"
+ },
+ {
+  "id": "buenos-aires",
+  "name": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.6,
+  "lon": -58.38,
+  "scores": {
+   "sun": 6.9,
+   "business": 6.2,
+   "beach": 5.7,
+   "budget": 8.7,
+   "culture": 8.8
+  },
+  "sub": {
+   "sun": 7.6,
+   "bars": 10,
+   "peace": 6.5,
+   "budget": 8.5
+  },
+  "months": [
+   7.4,
+   7.6,
+   8.0,
+   7.2,
+   6.3,
+   5.7,
+   5.4,
+   5.7,
+   6.3,
+   7.2,
+   8.0,
+   7.6
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 3/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Obelisco (in Buenos Aires)"
+ },
+ {
+  "id": "cape-town",
+  "name": "Cape Town",
+  "country": "South Africa",
+  "lat": -33.92,
+  "lon": 18.42,
+  "scores": {
+   "sun": 7.6,
+   "business": 5.7,
+   "beach": 8.0,
+   "budget": 8.4,
+   "culture": 7.7
+  },
+  "sub": {
+   "sun": 8.6,
+   "bars": 9,
+   "peace": 3.9,
+   "budget": 8.1
+  },
+  "months": [
+   8.7,
+   8.6,
+   8.2,
+   7.7,
+   7.3,
+   6.9,
+   6.8,
+   6.9,
+   7.3,
+   7.7,
+   8.2,
+   8.6
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 3.9/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Table Mountain (in Cape Town)"
+ },
+ {
+  "id": "marrakech",
+  "name": "Marrakech",
+  "country": "Morocco",
+  "lat": 31.63,
+  "lon": -7.99,
+  "scores": {
+   "sun": 5.3,
+   "business": 6.0,
+   "beach": 4.7,
+   "budget": 8.1,
+   "culture": 7.7
+  },
+  "sub": {
+   "sun": 7.3,
+   "bars": 6,
+   "peace": 5.4,
+   "budget": 9.0
+  },
+  "months": [
+   7.0,
+   7.3,
+   8.2,
+   8.6,
+   7.4,
+   6.6,
+   6.3,
+   6.6,
+   7.4,
+   8.6,
+   8.2,
+   7.3
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 1/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Jemaa el-Fnaa (in Marrakech)"
+ },
+ {
+  "id": "cairo",
+  "name": "Cairo",
+  "country": "Egypt",
+  "lat": 30.04,
+  "lon": 31.24,
+  "scores": {
+   "sun": 5.3,
+   "business": 6.1,
+   "beach": 4.8,
+   "budget": 8.6,
+   "culture": 8.1
+  },
+  "sub": {
+   "sun": 7.8,
+   "bars": 6,
+   "peace": 4.7,
+   "budget": 9.4
+  },
+  "months": [
+   7.5,
+   7.8,
+   8.5,
+   9.5,
+   8.5,
+   7.8,
+   7.5,
+   7.8,
+   8.5,
+   9.5,
+   8.5,
+   7.8
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 1/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Egyptian Museum (in Cairo); Giza pyramids are in Giza, not Cairo"
+ },
+ {
+  "id": "nairobi",
+  "name": "Nairobi",
+  "country": "Kenya",
+  "lat": -1.29,
+  "lon": 36.82,
+  "scores": {
+   "sun": 5.5,
+   "business": 5.5,
+   "beach": 4.6,
+   "budget": 7.9,
+   "culture": 7.0
+  },
+  "sub": {
+   "sun": 8.0,
+   "bars": 8,
+   "peace": 3.7,
+   "budget": 8.5
+  },
+  "months": [
+   8.0,
+   8.0,
+   7.9,
+   7.8,
+   7.6,
+   7.6,
+   7.5,
+   7.6,
+   7.6,
+   7.8,
+   7.9,
+   8.0
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 1/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Nairobi National Park (in Nairobi)"
+ },
+ {
+  "id": "mumbai",
+  "name": "Mumbai",
+  "country": "India",
+  "lat": 19.08,
+  "lon": 72.88,
+  "scores": {
+   "sun": 6.5,
+   "business": 5.7,
+   "beach": 6.6,
+   "budget": 8.3,
+   "culture": 7.7
+  },
+  "sub": {
+   "sun": 7.3,
+   "bars": 8,
+   "peace": 4.4,
+   "budget": 9.4
+  },
+  "months": [
+   7.3,
+   7.3,
+   7.3,
+   7.4,
+   7.5,
+   7.5,
+   7.5,
+   7.5,
+   7.5,
+   7.4,
+   7.3,
+   7.3
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 4.4/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Gateway of India (in Mumbai)"
+ },
+ {
+  "id": "bangkok",
+  "name": "Bangkok",
+  "country": "Thailand",
+  "lat": 13.76,
+  "lon": 100.5,
+  "scores": {
+   "sun": 6.4,
+   "business": 5.8,
+   "beach": 5.2,
+   "budget": 8.4,
+   "culture": 8.5
+  },
+  "sub": {
+   "sun": 6.9,
+   "bars": 10,
+   "peace": 5.4,
+   "budget": 7.8
+  },
+  "months": [
+   6.9,
+   6.9,
+   6.9,
+   6.8,
+   6.7,
+   6.7,
+   6.7,
+   6.7,
+   6.7,
+   6.8,
+   6.9,
+   6.9
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 3/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Grand Palace (in Bangkok)"
+ },
+ {
+  "id": "singapore",
+  "name": "Singapore",
+  "country": "Singapore",
+  "lat": 1.35,
+  "lon": 103.82,
+  "scores": {
+   "sun": 7.3,
+   "business": 8.0,
+   "beach": 6.6,
+   "budget": 5.9,
+   "culture": 7.3
+  },
+  "sub": {
+   "sun": 6.4,
+   "bars": 8,
+   "peace": 8.4,
+   "budget": 2.8
+  },
+  "months": [
+   6.4,
+   6.4,
+   6.4,
+   6.3,
+   6.3,
+   6.2,
+   6.2,
+   6.2,
+   6.3,
+   6.3,
+   6.4,
+   6.4
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 2.8/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Marina Bay Sands (in Singapore)"
+ },
+ {
+  "id": "hong-kong",
+  "name": "Hong Kong",
+  "country": "Hong Kong SAR",
+  "lat": 22.32,
+  "lon": 114.17,
+  "scores": {
+   "sun": 6.6,
+   "business": 7.5,
+   "beach": 5.9,
+   "budget": 6.1,
+   "culture": 7.3
+  },
+  "sub": {
+   "sun": 5.4,
+   "bars": 9,
+   "peace": 6.0,
+   "budget": 3.5
+  },
+  "months": [
+   5.2,
+   5.4,
+   6.0,
+   6.8,
+   6.7,
+   6.1,
+   5.9,
+   6.1,
+   6.7,
+   6.8,
+   6.0,
+   5.4
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 3.5/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Victoria Peak (in Hong Kong)"
+ },
+ {
+  "id": "tokyo",
+  "name": "Tokyo",
+  "country": "Japan",
+  "lat": 35.68,
+  "lon": 139.69,
+  "scores": {
+   "sun": 6.0,
+   "business": 6.8,
+   "beach": 4.4,
+   "budget": 6.6,
+   "culture": 8.8
+  },
+  "sub": {
+   "sun": 3.4,
+   "bars": 10,
+   "peace": 8.0,
+   "budget": 4.0
+  },
+  "months": [
+   3.1,
+   3.4,
+   4.4,
+   5.7,
+   7.0,
+   6.6,
+   6.3,
+   6.6,
+   7.0,
+   5.7,
+   4.4,
+   3.4
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 4.0/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Senso-ji Temple (in Tokyo)"
+ },
+ {
+  "id": "seoul",
+  "name": "Seoul",
+  "country": "South Korea",
+  "lat": 37.57,
+  "lon": 126.98,
+  "scores": {
+   "sun": 5.3,
+   "business": 7.1,
+   "beach": 3.7,
+   "budget": 6.5,
+   "culture": 8.3
+  },
+  "sub": {
+   "sun": 2.9,
+   "bars": 10,
+   "peace": 6.7,
+   "budget": 4.8
+  },
+  "months": [
+   2.9,
+   2.9,
+   2.9,
+   4.7,
+   6.4,
+   7.1,
+   6.7,
+   7.1,
+   6.4,
+   4.7,
+   2.9,
+   2.9
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 3/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Gyeongbokgung Palace (in Seoul)"
+ },
+ {
+  "id": "sydney",
+  "name": "Sydney",
+  "country": "Australia",
+  "lat": -33.87,
+  "lon": 151.21,
+  "scores": {
+   "sun": 8.3,
+   "business": 5.9,
+   "beach": 8.2,
+   "budget": 6.3,
+   "culture": 7.2
+  },
+  "sub": {
+   "sun": 7.9,
+   "bars": 8,
+   "peace": 7.7,
+   "budget": 3.1
+  },
+  "months": [
+   8.1,
+   7.9,
+   7.5,
+   7.0,
+   6.4,
+   6.0,
+   5.8,
+   6.0,
+   6.4,
+   7.0,
+   7.5,
+   7.9
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 3.1/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Sydney Opera House (in Sydney)"
+ },
+ {
+  "id": "auckland",
+  "name": "Auckland",
+  "country": "New Zealand",
+  "lat": -36.85,
+  "lon": 174.76,
+  "scores": {
+   "sun": 7.5,
+   "business": 5.9,
+   "beach": 7.2,
+   "budget": 6.0,
+   "culture": 6.9
+  },
+  "sub": {
+   "sun": 6.5,
+   "bars": 7,
+   "peace": 8.7,
+   "budget": 4.4
+  },
+  "months": [
+   6.7,
+   6.5,
+   6.1,
+   5.5,
+   5.0,
+   4.6,
+   4.4,
+   4.6,
+   5.0,
+   5.5,
+   6.1,
+   6.5
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 4.4/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Sky Tower (in Auckland)"
+ },
+ {
+  "id": "denpasar-bali",
+  "name": "Denpasar (Bali)",
+  "country": "Indonesia",
+  "lat": -8.67,
+  "lon": 115.21,
+  "scores": {
+   "sun": 7.8,
+   "business": 6.2,
+   "beach": 8.4,
+   "budget": 8.4,
+   "culture": 8.3
+  },
+  "sub": {
+   "sun": 7.4,
+   "bars": 8,
+   "peace": 6.4,
+   "budget": 8.8
+  },
+  "months": [
+   7.4,
+   7.4,
+   7.5,
+   7.5,
+   7.6,
+   7.6,
+   7.7,
+   7.6,
+   7.6,
+   7.5,
+   7.5,
+   7.4
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 6.4/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Bajra Sandhi Monument (in Denpasar)"
+ },
+ {
+  "id": "kuala-lumpur",
+  "name": "Kuala Lumpur",
+  "country": "Malaysia",
+  "lat": 3.14,
+  "lon": 101.69,
+  "scores": {
+   "sun": 6.1,
+   "business": 6.1,
+   "beach": 5.0,
+   "budget": 7.7,
+   "culture": 8.0
+  },
+  "sub": {
+   "sun": 6.2,
+   "bars": 8,
+   "peace": 7.9,
+   "budget": 8.1
+  },
+  "months": [
+   6.2,
+   6.2,
+   6.2,
+   6.2,
+   6.2,
+   6.2,
+   6.2,
+   6.2,
+   6.2,
+   6.2,
+   6.2,
+   6.2
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 2/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Petronas Towers (in Kuala Lumpur)"
+ },
+ {
+  "id": "jakarta",
+  "name": "Jakarta",
+  "country": "Indonesia",
+  "lat": -6.21,
+  "lon": 106.85,
+  "scores": {
+   "sun": 6.4,
+   "business": 5.9,
+   "beach": 6.0,
+   "budget": 7.7,
+   "culture": 7.8
+  },
+  "sub": {
+   "sun": 6.4,
+   "bars": 8,
+   "peace": 6.4,
+   "budget": 8.1
+  },
+  "months": [
+   6.4,
+   6.4,
+   6.4,
+   6.3,
+   6.3,
+   6.2,
+   6.2,
+   6.2,
+   6.3,
+   6.3,
+   6.4,
+   6.4
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 5/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Monas National Monument (in Jakarta); Bali is a separate island ~1,000km east"
+ },
+ {
+  "id": "stone-town-zanzibar",
+  "name": "Stone Town (Zanzibar)",
+  "country": "Tanzania",
+  "lat": -6.16,
+  "lon": 39.19,
+  "scores": {
+   "sun": 7.1,
+   "business": 6.1,
+   "beach": 8.0,
+   "budget": 8.1,
+   "culture": 7.7
+  },
+  "sub": {
+   "sun": 7.7,
+   "bars": 6,
+   "peace": 5.6,
+   "budget": 8.8
+  },
+  "months": [
+   7.6,
+   7.7,
+   7.9,
+   8.1,
+   8.3,
+   8.5,
+   8.6,
+   8.5,
+   8.3,
+   8.1,
+   7.9,
+   7.7
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 5.6/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "House of Wonders (in Stone Town, Zanzibar)"
+ },
+ {
+  "id": "male",
+  "name": "Male",
+  "country": "Maldives",
+  "lat": 4.18,
+  "lon": 73.51,
+  "scores": {
+   "sun": 6.4,
+   "business": 5.5,
+   "beach": 7.7,
+   "budget": 5.2,
+   "culture": 4.8
+  },
+  "sub": {
+   "sun": 7.6,
+   "bars": 2,
+   "peace": 6.0,
+   "budget": 5.0
+  },
+  "months": [
+   7.6,
+   7.6,
+   7.6,
+   7.6,
+   7.6,
+   7.6,
+   7.6,
+   7.6,
+   7.6,
+   7.6,
+   7.6,
+   7.6
+  ],
+  "downside": "Weakest Voyagl sub-score: bars/nightlife 2/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Hukuru Miskiy mosque (in Male)"
+ },
+ {
+  "id": "victoria-mahe",
+  "name": "Victoria (Mahe)",
+  "country": "Seychelles",
+  "lat": -4.62,
+  "lon": 55.45,
+  "scores": {
+   "sun": 7.1,
+   "business": 5.5,
+   "beach": 7.9,
+   "budget": 5.8,
+   "culture": 6.0
+  },
+  "sub": {
+   "sun": 7.3,
+   "bars": 5,
+   "peace": 6.0,
+   "budget": 4.4
+  },
+  "months": [
+   7.3,
+   7.3,
+   7.5,
+   7.6,
+   7.8,
+   8.0,
+   8.0,
+   8.0,
+   7.8,
+   7.6,
+   7.5,
+   7.3
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 4.4/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Victoria Clocktower (in Victoria, Mahe)"
+ },
+ {
+  "id": "grand-baie",
+  "name": "Grand Baie",
+  "country": "Mauritius",
+  "lat": -20.01,
+  "lon": 57.58,
+  "scores": {
+   "sun": 7.8,
+   "business": 6.0,
+   "beach": 8.1,
+   "budget": 7.1,
+   "culture": 7.0
+  },
+  "sub": {
+   "sun": 7.8,
+   "bars": 7,
+   "peace": 7.3,
+   "budget": 6.9
+  },
+  "months": [
+   7.7,
+   7.8,
+   8.1,
+   8.4,
+   8.6,
+   8.3,
+   8.2,
+   8.3,
+   8.6,
+   8.4,
+   8.1,
+   7.8
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 6.9/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Sir Seewoosagur Ramgoolam Botanical Garden (in Pamplemousses, not Grand Baie)"
+ },
+ {
+  "id": "fira-santorini",
+  "name": "Fira (Santorini)",
+  "country": "Greece",
+  "lat": 36.42,
+  "lon": 25.43,
+  "scores": {
+   "sun": 6.6,
+   "business": 5.6,
+   "beach": 6.3,
+   "budget": 6.7,
+   "culture": 7.8
+  },
+  "sub": {
+   "sun": 5.7,
+   "bars": 8,
+   "peace": 6.5,
+   "budget": 5.0
+  },
+  "months": [
+   5.5,
+   5.7,
+   6.3,
+   7.2,
+   8.1,
+   8.7,
+   8.4,
+   8.7,
+   8.1,
+   7.2,
+   6.3,
+   5.7
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 5.0/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Santorini caldera (Fira, Santorini)"
+ },
+ {
+  "id": "ibiza-town",
+  "name": "Ibiza Town",
+  "country": "Spain",
+  "lat": 38.91,
+  "lon": 1.43,
+  "scores": {
+   "sun": 7.8,
+   "business": 5.6,
+   "beach": 7.4,
+   "budget": 6.7,
+   "culture": 7.5
+  },
+  "sub": {
+   "sun": 6.2,
+   "bars": 10,
+   "peace": 7.4,
+   "budget": 5.0
+  },
+  "months": [
+   6.0,
+   6.2,
+   6.8,
+   7.7,
+   8.6,
+   8.2,
+   8.0,
+   8.2,
+   8.6,
+   7.7,
+   6.8,
+   6.2
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 5.0/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Dalt Vila old town (in Ibiza Town)"
+ },
+ {
+  "id": "tulum",
+  "name": "Tulum",
+  "country": "Mexico",
+  "lat": 20.21,
+  "lon": -87.43,
+  "scores": {
+   "sun": 7.2,
+   "business": 5.3,
+   "beach": 8.0,
+   "budget": 7.7,
+   "culture": 7.0
+  },
+  "sub": {
+   "sun": 8.4,
+   "bars": 8,
+   "peace": 2.6,
+   "budget": 6.9
+  },
+  "months": [
+   8.4,
+   8.4,
+   8.2,
+   8.0,
+   7.7,
+   7.5,
+   7.5,
+   7.5,
+   7.7,
+   8.0,
+   8.2,
+   8.4
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 2.6/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Tulum Ruins (in Tulum); Chichen Itza is a separate site inland"
+ },
+ {
+  "id": "patong-phuket",
+  "name": "Patong (Phuket)",
+  "country": "Thailand",
+  "lat": 7.9,
+  "lon": 98.3,
+  "scores": {
+   "sun": 7.7,
+   "business": 5.6,
+   "beach": 7.7,
+   "budget": 7.8,
+   "culture": 7.2
+  },
+  "sub": {
+   "sun": 7.2,
+   "bars": 10,
+   "peace": 5.4,
+   "budget": 8.1
+  },
+  "months": [
+   7.2,
+   7.2,
+   7.2,
+   7.2,
+   7.2,
+   7.2,
+   7.2,
+   7.2,
+   7.2,
+   7.2,
+   7.2,
+   7.2
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 5.4/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Big Buddha (near Chalong, Phuket island, not Patong)"
+ },
+ {
+  "id": "chaweng-koh-samui",
+  "name": "Chaweng (Koh Samui)",
+  "country": "Thailand",
+  "lat": 9.53,
+  "lon": 100.06,
+  "scores": {
+   "sun": 7.5,
+   "business": 5.6,
+   "beach": 7.8,
+   "budget": 7.6,
+   "culture": 7.0
+  },
+  "sub": {
+   "sun": 7.4,
+   "bars": 9,
+   "peace": 5.4,
+   "budget": 8.1
+  },
+  "months": [
+   7.4,
+   7.4,
+   7.4,
+   7.3,
+   7.2,
+   7.2,
+   7.2,
+   7.2,
+   7.2,
+   7.3,
+   7.4,
+   7.4
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 5.4/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Big Buddha Temple (in Bophut, Koh Samui, not Chaweng)"
+ },
+ {
+  "id": "panaji-goa",
+  "name": "Panaji (Goa)",
+  "country": "India",
+  "lat": 15.49,
+  "lon": 73.83,
+  "scores": {
+   "sun": 6.8,
+   "business": 5.8,
+   "beach": 7.5,
+   "budget": 8.2,
+   "culture": 7.4
+  },
+  "sub": {
+   "sun": 7.7,
+   "bars": 7,
+   "peace": 4.4,
+   "budget": 9.4
+  },
+  "months": [
+   7.6,
+   7.7,
+   7.8,
+   8.0,
+   8.2,
+   8.3,
+   8.3,
+   8.3,
+   8.2,
+   8.0,
+   7.8,
+   7.7
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 4.4/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Basilica of Bom Jesus (in Old Goa, near Panaji)"
+ },
+ {
+  "id": "galle",
+  "name": "Galle",
+  "country": "Sri Lanka",
+  "lat": 6.03,
+  "lon": 80.22,
+  "scores": {
+   "sun": 6.4,
+   "business": 5.9,
+   "beach": 7.4,
+   "budget": 7.8,
+   "culture": 7.4
+  },
+  "sub": {
+   "sun": 7.3,
+   "bars": 5,
+   "peace": 5.1,
+   "budget": 8.8
+  },
+  "months": [
+   7.3,
+   7.3,
+   7.3,
+   7.4,
+   7.5,
+   7.5,
+   7.5,
+   7.5,
+   7.5,
+   7.4,
+   7.3,
+   7.3
+  ],
+  "downside": "Weakest Voyagl sub-score: bars/nightlife 5/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Galle Fort (in Galle)"
+ },
+ {
+  "id": "gili-trawangan",
+  "name": "Gili Trawangan",
+  "country": "Indonesia",
+  "lat": -8.35,
+  "lon": 116.04,
+  "scores": {
+   "sun": 7.9,
+   "business": 5.8,
+   "beach": 8.5,
+   "budget": 7.5,
+   "culture": 6.5
+  },
+  "sub": {
+   "sun": 7.6,
+   "bars": 8,
+   "peace": 6.4,
+   "budget": 8.8
+  },
+  "months": [
+   7.6,
+   7.6,
+   7.6,
+   7.6,
+   7.6,
+   7.6,
+   7.6,
+   7.6,
+   7.6,
+   7.6,
+   7.6,
+   7.6
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 6.4/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Gili Trawangan viewpoint (on the island); Lombok is the larger island nearby"
+ },
+ {
+  "id": "nadi",
+  "name": "Nadi",
+  "country": "Fiji",
+  "lat": -17.78,
+  "lon": 177.44,
+  "scores": {
+   "sun": 6.7,
+   "business": 5.7,
+   "beach": 7.3,
+   "budget": 6.6,
+   "culture": 6.3
+  },
+  "sub": {
+   "sun": 7.3,
+   "bars": 5,
+   "peace": 6.0,
+   "budget": 6.9
+  },
+  "months": [
+   7.3,
+   7.3,
+   7.5,
+   7.8,
+   8.0,
+   8.2,
+   8.3,
+   8.2,
+   8.0,
+   7.8,
+   7.5,
+   7.3
+  ],
+  "downside": "Weakest Voyagl sub-score: bars/nightlife 5/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Sri Siva Subramaniya Temple (in Nadi)"
+ },
+ {
+  "id": "santa-maria-sal",
+  "name": "Santa Maria (Sal)",
+  "country": "Cape Verde",
+  "lat": 16.6,
+  "lon": -22.9,
+  "scores": {
+   "sun": 7.5,
+   "business": 5.9,
+   "beach": 8.3,
+   "budget": 7.1,
+   "culture": 6.2
+  },
+  "sub": {
+   "sun": 8.7,
+   "bars": 6,
+   "peace": 6.0,
+   "budget": 7.5
+  },
+  "months": [
+   8.6,
+   8.7,
+   8.9,
+   9.1,
+   8.9,
+   8.7,
+   8.6,
+   8.7,
+   8.9,
+   9.1,
+   8.9,
+   8.7
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 6.0/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Sal salt pans (in Pedra de Lume, Sal island, not Santa Maria)"
+ },
+ {
+  "id": "funchal-madeira",
+  "name": "Funchal (Madeira)",
+  "country": "Portugal",
+  "lat": 32.67,
+  "lon": -16.92,
+  "scores": {
+   "sun": 6.8,
+   "business": 6.0,
+   "beach": 6.4,
+   "budget": 6.8,
+   "culture": 7.5
+  },
+  "sub": {
+   "sun": 6.1,
+   "bars": 7,
+   "peace": 8.3,
+   "budget": 6.2
+  },
+  "months": [
+   6.0,
+   6.1,
+   6.4,
+   6.9,
+   7.3,
+   7.6,
+   7.7,
+   7.6,
+   7.3,
+   6.9,
+   6.4,
+   6.1
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 6/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Funchal cable car to Monte (in Funchal, Madeira)"
+ },
+ {
+  "id": "santa-cruz-de-tenerife",
+  "name": "Santa Cruz de Tenerife",
+  "country": "Spain",
+  "lat": 28.47,
+  "lon": -16.25,
+  "scores": {
+   "sun": 7.4,
+   "business": 5.9,
+   "beach": 7.5,
+   "budget": 6.8,
+   "culture": 6.9
+  },
+  "sub": {
+   "sun": 7.2,
+   "bars": 7,
+   "peace": 7.4,
+   "budget": 6.2
+  },
+  "months": [
+   7.1,
+   7.2,
+   7.6,
+   8.1,
+   8.6,
+   8.2,
+   8.1,
+   8.2,
+   8.6,
+   8.1,
+   7.6,
+   7.2
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 6.2/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Auditorio de Tenerife (in Santa Cruz de Tenerife)"
+ },
+ {
+  "id": "limassol",
+  "name": "Limassol",
+  "country": "Cyprus",
+  "lat": 34.67,
+  "lon": 33.04,
+  "scores": {
+   "sun": 7.0,
+   "business": 5.5,
+   "beach": 7.0,
+   "budget": 6.7,
+   "culture": 6.9
+  },
+  "sub": {
+   "sun": 6.8,
+   "bars": 8,
+   "peace": 5.8,
+   "budget": 5.6
+  },
+  "months": [
+   6.5,
+   6.8,
+   7.5,
+   8.5,
+   8.5,
+   7.8,
+   7.5,
+   7.8,
+   8.5,
+   8.5,
+   7.5,
+   6.8
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 5.6/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Limassol Castle (in Limassol)"
+ },
+ {
+  "id": "valletta",
+  "name": "Valletta",
+  "country": "Malta",
+  "lat": 35.9,
+  "lon": 14.51,
+  "scores": {
+   "sun": 6.5,
+   "business": 5.6,
+   "beach": 6.1,
+   "budget": 7.1,
+   "culture": 7.8
+  },
+  "sub": {
+   "sun": 6.4,
+   "bars": 8,
+   "peace": 6.0,
+   "budget": 5.6
+  },
+  "months": [
+   6.1,
+   6.4,
+   7.1,
+   8.1,
+   8.6,
+   7.9,
+   7.6,
+   7.9,
+   8.6,
+   8.1,
+   7.1,
+   6.4
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 5.6/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "St Johns Co-Cathedral (in Valletta)"
+ },
+ {
+  "id": "dubrovnik",
+  "name": "Dubrovnik",
+  "country": "Croatia",
+  "lat": 42.65,
+  "lon": 18.09,
+  "scores": {
+   "sun": 6.6,
+   "business": 5.8,
+   "beach": 6.6,
+   "budget": 6.8,
+   "culture": 8.2
+  },
+  "sub": {
+   "sun": 4.8,
+   "bars": 7,
+   "peace": 7.6,
+   "budget": 5.6
+  },
+  "months": [
+   4.6,
+   4.8,
+   5.6,
+   6.7,
+   7.7,
+   8.1,
+   7.8,
+   8.1,
+   7.7,
+   6.7,
+   5.6,
+   4.8
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 5.6/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Dubrovnik city walls (in Dubrovnik)"
+ },
+ {
+  "id": "kotor",
+  "name": "Kotor",
+  "country": "Montenegro",
+  "lat": 42.42,
+  "lon": 18.77,
+  "scores": {
+   "sun": 5.7,
+   "business": 5.7,
+   "beach": 5.8,
+   "budget": 7.0,
+   "culture": 7.7
+  },
+  "sub": {
+   "sun": 4.6,
+   "bars": 6,
+   "peace": 6.9,
+   "budget": 7.5
+  },
+  "months": [
+   4.3,
+   4.6,
+   5.4,
+   6.6,
+   7.8,
+   7.3,
+   7.0,
+   7.3,
+   7.8,
+   6.6,
+   5.4,
+   4.6
+  ],
+  "downside": "Weakest Voyagl sub-score: bars/nightlife 6/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Kotor Fortress walls (in Kotor)"
+ },
+ {
+  "id": "sarande",
+  "name": "Sarande",
+  "country": "Albania",
+  "lat": 39.87,
+  "lon": 20.01,
+  "scores": {
+   "sun": 6.5,
+   "business": 5.7,
+   "beach": 7.0,
+   "budget": 7.3,
+   "culture": 7.2
+  },
+  "sub": {
+   "sun": 5.6,
+   "bars": 7,
+   "peace": 6.3,
+   "budget": 8.8
+  },
+  "months": [
+   5.3,
+   5.6,
+   6.4,
+   7.4,
+   8.5,
+   7.8,
+   7.6,
+   7.8,
+   8.5,
+   7.4,
+   6.4,
+   5.6
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 6.3/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Butrint ruins (near Ksamil, south of Sarande)"
+ },
+ {
+  "id": "batumi",
+  "name": "Batumi",
+  "country": "Georgia",
+  "lat": 41.65,
+  "lon": 41.64,
+  "scores": {
+   "sun": 5.5,
+   "business": 5.1,
+   "beach": 5.8,
+   "budget": 7.2,
+   "culture": 7.2
+  },
+  "sub": {
+   "sun": 4.0,
+   "bars": 8,
+   "peace": 4.6,
+   "budget": 8.8
+  },
+  "months": [
+   3.7,
+   4.0,
+   4.7,
+   5.7,
+   6.7,
+   7.4,
+   7.7,
+   7.4,
+   6.7,
+   5.7,
+   4.7,
+   4.0
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 4.6/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Ali and Nino statue (in Batumi)"
+ },
+ {
+  "id": "essaouira",
+  "name": "Essaouira",
+  "country": "Morocco",
+  "lat": 31.51,
+  "lon": -9.77,
+  "scores": {
+   "sun": 6.3,
+   "business": 5.9,
+   "beach": 7.2,
+   "budget": 7.7,
+   "culture": 7.4
+  },
+  "sub": {
+   "sun": 6.7,
+   "bars": 5,
+   "peace": 5.4,
+   "budget": 8.8
+  },
+  "months": [
+   6.6,
+   6.7,
+   7.0,
+   7.4,
+   7.7,
+   8.0,
+   8.1,
+   8.0,
+   7.7,
+   7.4,
+   7.0,
+   6.7
+  ],
+  "downside": "Weakest Voyagl sub-score: bars/nightlife 5/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Essaouira medina and port (in Essaouira)"
+ },
+ {
+  "id": "sharm-el-sheikh",
+  "name": "Sharm El Sheikh",
+  "country": "Egypt",
+  "lat": 27.92,
+  "lon": 34.33,
+  "scores": {
+   "sun": 7.8,
+   "business": 5.6,
+   "beach": 8.6,
+   "budget": 7.4,
+   "culture": 6.2
+  },
+  "sub": {
+   "sun": 8.7,
+   "bars": 8,
+   "peace": 4.7,
+   "budget": 8.1
+  },
+  "months": [
+   8.5,
+   8.7,
+   9.5,
+   9.0,
+   8.0,
+   7.3,
+   7.0,
+   7.3,
+   8.0,
+   9.0,
+   9.5,
+   8.7
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 4.7/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Ras Mohammed National Park (south of Sharm El Sheikh)"
+ },
+ {
+  "id": "aqaba",
+  "name": "Aqaba",
+  "country": "Jordan",
+  "lat": 29.53,
+  "lon": 35.01,
+  "scores": {
+   "sun": 6.6,
+   "business": 5.8,
+   "beach": 7.6,
+   "budget": 6.8,
+   "culture": 6.1
+  },
+  "sub": {
+   "sun": 8.0,
+   "bars": 4,
+   "peace": 5.6,
+   "budget": 7.5
+  },
+  "months": [
+   7.7,
+   8.0,
+   8.9,
+   8.7,
+   7.4,
+   6.5,
+   6.2,
+   6.5,
+   7.4,
+   8.7,
+   8.9,
+   8.0
+  ],
+  "downside": "Weakest Voyagl sub-score: bars/nightlife 4/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Aqaba Fort (in Aqaba); Petra is a separate inland site"
+ },
+ {
+  "id": "salalah",
+  "name": "Salalah",
+  "country": "Oman",
+  "lat": 17.02,
+  "lon": 54.09,
+  "scores": {
+   "sun": 7.2,
+   "business": 6.1,
+   "beach": 8.5,
+   "budget": 6.8,
+   "culture": 6.0
+  },
+  "sub": {
+   "sun": 9.0,
+   "bars": 3,
+   "peace": 6.6,
+   "budget": 7.5
+  },
+  "months": [
+   9.1,
+   9.0,
+   8.8,
+   8.5,
+   8.2,
+   8.0,
+   7.9,
+   8.0,
+   8.2,
+   8.5,
+   8.8,
+   9.0
+  ],
+  "downside": "Weakest Voyagl sub-score: bars/nightlife 3/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Al Baleed Archaeological Park (in Salalah)"
+ },
+ {
+  "id": "duong-dong-phu-quoc",
+  "name": "Duong Dong (Phu Quoc)",
+  "country": "Vietnam",
+  "lat": 10.29,
+  "lon": 103.96,
+  "scores": {
+   "sun": 7.3,
+   "business": 5.9,
+   "beach": 8.3,
+   "budget": 7.2,
+   "culture": 6.5
+  },
+  "sub": {
+   "sun": 7.0,
+   "bars": 6,
+   "peace": 6.7,
+   "budget": 8.8
+  },
+  "months": [
+   7.0,
+   7.0,
+   7.1,
+   7.1,
+   7.2,
+   7.3,
+   7.3,
+   7.3,
+   7.2,
+   7.1,
+   7.1,
+   7.0
+  ],
+  "downside": "Weakest Voyagl sub-score: bars/nightlife 6/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Phu Quoc night market (in Duong Dong)"
+ },
+ {
+  "id": "el-nido-palawan",
+  "name": "El Nido (Palawan)",
+  "country": "Philippines",
+  "lat": 11.2,
+  "lon": 119.42,
+  "scores": {
+   "sun": 7.0,
+   "business": 5.5,
+   "beach": 8.1,
+   "budget": 7.1,
+   "culture": 6.2
+  },
+  "sub": {
+   "sun": 7.3,
+   "bars": 6,
+   "peace": 4.8,
+   "budget": 8.5
+  },
+  "months": [
+   7.3,
+   7.3,
+   7.3,
+   7.3,
+   7.3,
+   7.3,
+   7.3,
+   7.3,
+   7.3,
+   7.3,
+   7.3,
+   7.3
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 4.8/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Big Lagoon (near El Nido, Palawan)"
+ },
+ {
+  "id": "queenstown",
+  "name": "Queenstown",
+  "country": "New Zealand",
+  "lat": -45.03,
+  "lon": 168.66,
+  "scores": {
+   "sun": 6.6,
+   "business": 5.7,
+   "beach": 4.9,
+   "budget": 6.0,
+   "culture": 7.3
+  },
+  "sub": {
+   "sun": 5.8,
+   "bars": 9,
+   "peace": 8.7,
+   "budget": 3.8
+  },
+  "months": [
+   6.0,
+   5.8,
+   5.2,
+   4.4,
+   3.6,
+   3.0,
+   2.8,
+   3.0,
+   3.6,
+   4.4,
+   5.2,
+   5.8
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 3/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Skyline Gondola (in Queenstown)"
+ },
+ {
+  "id": "byron-bay",
+  "name": "Byron Bay",
+  "country": "Australia",
+  "lat": -28.64,
+  "lon": 153.61,
+  "scores": {
+   "sun": 8.2,
+   "business": 5.8,
+   "beach": 8.5,
+   "budget": 6.1,
+   "culture": 6.3
+  },
+  "sub": {
+   "sun": 8.2,
+   "bars": 7,
+   "peace": 7.7,
+   "budget": 4.4
+  },
+  "months": [
+   8.1,
+   8.2,
+   8.5,
+   7.9,
+   7.4,
+   7.0,
+   6.8,
+   7.0,
+   7.4,
+   7.9,
+   8.5,
+   8.2
+  ],
+  "downside": "Weakest Voyagl sub-score: budget/value 4.4/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Cape Byron Lighthouse (in Byron Bay)"
+ },
+ {
+  "id": "punta-cana",
+  "name": "Punta Cana",
+  "country": "Dominican Republic",
+  "lat": 18.58,
+  "lon": -68.4,
+  "scores": {
+   "sun": 7.8,
+   "business": 5.6,
+   "beach": 8.5,
+   "budget": 6.8,
+   "culture": 5.9
+  },
+  "sub": {
+   "sun": 8.5,
+   "bars": 7,
+   "peace": 5.5,
+   "budget": 6.9
+  },
+  "months": [
+   8.6,
+   8.5,
+   8.4,
+   8.2,
+   8.0,
+   7.9,
+   7.9,
+   7.9,
+   8.0,
+   8.2,
+   8.4,
+   8.5
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 5.5/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Indigenous Eyes Ecological Park (in Punta Cana); Santo Domingo is the separate capital"
+ },
+ {
+  "id": "montego-bay",
+  "name": "Montego Bay",
+  "country": "Jamaica",
+  "lat": 18.48,
+  "lon": -77.92,
+  "scores": {
+   "sun": 7.6,
+   "business": 5.7,
+   "beach": 8.0,
+   "budget": 7.4,
+   "culture": 7.0
+  },
+  "sub": {
+   "sun": 8.4,
+   "bars": 8,
+   "peace": 5.2,
+   "budget": 6.9
+  },
+  "months": [
+   8.5,
+   8.4,
+   8.3,
+   8.1,
+   7.9,
+   7.8,
+   7.7,
+   7.8,
+   7.9,
+   8.1,
+   8.3,
+   8.4
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 5.2/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Rose Hall Great House (near Montego Bay)"
+ },
+ {
+  "id": "tamarindo",
+  "name": "Tamarindo",
+  "country": "Costa Rica",
+  "lat": 10.3,
+  "lon": -85.84,
+  "scores": {
+   "sun": 7.6,
+   "business": 5.7,
+   "beach": 7.9,
+   "budget": 7.0,
+   "culture": 6.7
+  },
+  "sub": {
+   "sun": 7.6,
+   "bars": 8,
+   "peace": 6.2,
+   "budget": 6.9
+  },
+  "months": [
+   7.6,
+   7.6,
+   7.7,
+   7.7,
+   7.8,
+   7.8,
+   7.9,
+   7.8,
+   7.8,
+   7.7,
+   7.7,
+   7.6
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 6.2/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Las Baulas National Marine Park (in Tamarindo)"
+ },
+ {
+  "id": "cartagena",
+  "name": "Cartagena",
+  "country": "Colombia",
+  "lat": 10.42,
+  "lon": -75.55,
+  "scores": {
+   "sun": 6.7,
+   "business": 5.5,
+   "beach": 7.1,
+   "budget": 8.7,
+   "culture": 8.3
+  },
+  "sub": {
+   "sun": 7.8,
+   "bars": 9,
+   "peace": 2.3,
+   "budget": 8.1
+  },
+  "months": [
+   7.9,
+   7.8,
+   7.8,
+   7.7,
+   7.7,
+   7.6,
+   7.6,
+   7.6,
+   7.7,
+   7.7,
+   7.8,
+   7.8
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 2.3/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Cartagena walled old city (in Cartagena); Rosario Islands are separate islands"
+ },
+ {
+  "id": "cusco",
+  "name": "Cusco",
+  "country": "Peru",
+  "lat": -13.53,
+  "lon": -71.97,
+  "scores": {
+   "sun": 4.8,
+   "business": 5.9,
+   "beach": 3.8,
+   "budget": 8.2,
+   "culture": 8.3
+  },
+  "sub": {
+   "sun": 6.2,
+   "bars": 7,
+   "peace": 5.1,
+   "budget": 8.8
+  },
+  "months": [
+   6.2,
+   6.2,
+   6.2,
+   6.1,
+   6.1,
+   6.0,
+   6.0,
+   6.0,
+   6.1,
+   6.1,
+   6.2,
+   6.2
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 0/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Qorikancha Temple (in Cusco); Machu Picchu is a separate site near Aguas Calientes"
+ },
+ {
+  "id": "ushuaia",
+  "name": "Ushuaia",
+  "country": "Argentina",
+  "lat": -54.8,
+  "lon": -68.3,
+  "scores": {
+   "sun": 4.1,
+   "business": 5.2,
+   "beach": 3.6,
+   "budget": 5.8,
+   "culture": 6.4
+  },
+  "sub": {
+   "sun": 3.2,
+   "bars": 5,
+   "peace": 6.5,
+   "budget": 6.9
+  },
+  "months": [
+   3.3,
+   3.2,
+   2.8,
+   2.2,
+   2.0,
+   2.0,
+   2.0,
+   2.0,
+   2.0,
+   2.2,
+   2.8,
+   3.2
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 2/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Tierra del Fuego National Park (near Ushuaia)"
+ },
+ {
+  "id": "san-pedro-de-atacama",
+  "name": "San Pedro de Atacama",
+  "country": "Chile",
+  "lat": -23.86,
+  "lon": -68.2,
+  "scores": {
+   "sun": 5.8,
+   "business": 6.1,
+   "beach": 4.9,
+   "budget": 7.3,
+   "culture": 6.8
+  },
+  "sub": {
+   "sun": 9.4,
+   "bars": 5,
+   "peace": 5.9,
+   "budget": 6.9
+  },
+  "months": [
+   9.3,
+   9.4,
+   9.4,
+   9.1,
+   8.7,
+   8.4,
+   8.3,
+   8.4,
+   8.7,
+   9.1,
+   9.4,
+   9.4
+  ],
+  "downside": "Weakest Voyagl sub-score: beach 0/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Valle de la Luna (near San Pedro de Atacama)"
+ },
+ {
+  "id": "mombasa",
+  "name": "Mombasa",
+  "country": "Kenya",
+  "lat": -4.05,
+  "lon": 39.67,
+  "scores": {
+   "sun": 6.8,
+   "business": 5.6,
+   "beach": 7.7,
+   "budget": 7.9,
+   "culture": 7.2
+  },
+  "sub": {
+   "sun": 7.7,
+   "bars": 7,
+   "peace": 3.7,
+   "budget": 8.5
+  },
+  "months": [
+   7.6,
+   7.7,
+   7.9,
+   8.1,
+   8.3,
+   8.5,
+   8.6,
+   8.5,
+   8.3,
+   8.1,
+   7.9,
+   7.7
+  ],
+  "downside": "Weakest Voyagl sub-score: peace 3.7/10 (editorial/sourced tiers, see methodology).",
+  "landmark": "Fort Jesus (in Mombasa)"
+ }
+]
