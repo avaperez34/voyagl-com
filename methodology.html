@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Methodology — Voyagl</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="assets/style.css"></head><body><header><nav><a class="brand" href=""><img src="assets/logo.svg" alt="Voyagl logo">VOYAGL</a><div><a href="compare.html">Compare</a> · <a href="premium.html">Premium</a> · <a href="methodology.html">Methodology</a></div></nav></header><main><h1 style="font-size:48px">Methodology</h1><pre style="white-space:pre-wrap;line-height:1.6;color:#d7e7f5"># Voyagl scoring methodology v1 (English, checked 2026-12-29)
+
+**Question Voyagl answers:** &quot;What is the best place to go now — for a sunbath, good bars, and peace?&quot; (and business / beach / budget / culture variants). No existing app combines these transparently; Voyagl does, with every input sourced or labelled editorial.
+
+## Cities
+44 major cities / touristic places worldwide (`data/cities.json`, source `data/cities.py`). Each record: city, country, coordinates, sunshine, Jan/Jul highs, peace, business, cost, tiers, and three named real places (beach/waterfront, nightlife district, landmark) located in that city — or explicitly labelled when outside it.
+
+## Sub-scores (0–10)
+- **Climate** = 55% sunshine (annual sunshine hours, WMO/national weather-service climate normals; 3,800h → 10) + 45% temperature comfort for the current month (interpolated Jan/Jul average highs, 27°C ideal). December therefore correctly favours southern-hemisphere summer (Sydney, Cape Town) and warm Gulf/Florida cities.
+- **Peace &amp; safety** = Global Peace Index 2025 country score (Institute for Economics &amp; Peace, June 2025), mapped 1.0→10, 3.2→0. Country-level, neutral wording. Voyagl never labels a place &quot;war/no war&quot; itself; it shows the sourced index and rank. Examples verified: Iceland 1.095 (#1), Ireland 1.260 (#2), New Zealand 1.282 (#3), Qatar 1.593 (#27), UAE 1.812 (#53), USA 2.443 (#128).
+- **Business** = GFCI 37 (Z/Yen, 20 Mar 2025) financial-centre rank where ranked (New York 1, London 2, Hong Kong 3, Singapore 4, Dubai 12…), mapped 10 − 0.12×rank. Cities not in the ranked list used get a **neutral-low 4.5, explicitly labelled** in-app — never an invented rank.
+- **Value** = cost-of-living index approx. 2025 (NYC=100), cheaper scores higher. Labelled approximate.
+- **Beach / Nightlife &amp; bars / Culture** = Voyagl **editorial tiers 0–10** with criteria: beach = in-city swimmable beach quality + season length; nightlife = density/quality of named bar districts + late-night culture; culture = museums/heritage/food scene depth. Each tier is anchored to a named, verifiable place in that city. These are **not user ratings and not reviews** — no invented stars, ever. Licensed review data (e.g. Google Places) is a later, paid layer.
+
+## Presets (weights published in-app)
+- Sunbath + Bars + Peace: climate .35, beach .20, nightlife .20, peace .25
+- Business trip: business .45, peace .20, climate .15, culture .10, value .10
+- Beach holiday: beach .40, climate .35, peace .15, value .10
+- Budget explorer: value .35, culture .25, nightlife .20, climate .20
+- Culture + Food scene: culture .45, nightlife .25, peace .15, value .15
+
+## December 2026 results (computed, not hand-picked)
+- Sunbath + Bars + Peace: **Dubai 8.4, Sydney 8.3, Miami 7.8, Denpasar (Bali) 7.8, Cape Town 7.6**
+- Business: Singapore 8.0, Dubai 7.7, London 7.5, Hong Kong 7.4
+- Beach: Denpasar (Bali) 8.4, Dubai/Muscat/Sydney 8.2
+- Budget: Buenos Aires 8.7, Cairo 8.6, Cape Town/Bangkok/Denpasar 8.4
+- Culture: Barcelona/Madrid 9.0, Berlin/Tokyo 8.8
+
+## Accuracy rules (the Dubai/Abu Dhabi lesson)
+1. City, country and coordinates checked per record; automated bounding-box test per country (`build.py`) — **44/44 pass, 0 errors**.
+2. Dubai and Abu Dhabi are separate records with distinct coordinates (25.20,55.27 vs 24.45,54.38); landmarks assigned to the correct emirate/city.
+3. Famous near-miss traps explicitly labelled in data: Giza pyramids are in **Giza, not Cairo**; Haeundae Beach is in **Busan, not Seoul**; Pattaya is a **separate city from Bangkok**; South Beach is in **Miami Beach (metro Miami)**; Ostia/Vouliagmeni/Carcavelos/Zandvoort labelled as outside their capitals.
+4. Inland cities say so (&quot;No sea beach — inland capital&quot;) instead of borrowing a coast.
+5. Rankings are never for sale. Sponsored placement, if ever, labelled and outside the score.
+
+## Honest limits v1
+- Peace is country-level (city crime data not yet licensed/standardised).
+- Cost index approximate; sunshine normals periods differ by country (WMO caveat).
+- Editorial tiers are judgement with criteria, open to challenge — that is why criteria + named places are published.
+- No live weather/flight prices yet; &quot;now&quot; = current month climate, not today&#x27;s forecast. Next: Open-Meteo live layer, more cities, voyagl.com website, iOS.
+
+## v1.1 expansion (2026-12-29)
+83 places (44 + 39 added): Jakarta plus touristic places/islands/small gems — Stone Town (Zanzibar), Male (Maldives), Victoria/Mahe (Seychelles), Grand Baie (Mauritius), Fira/Santorini, Ibiza Town, Tulum, Patong/Phuket, Chaweng/Koh Samui, Panaji/Goa, Galle, Gili Trawangan, Nadi (Fiji), Santa Maria/Sal (Cape Verde), Funchal/Madeira, Santa Cruz de Tenerife, Limassol, Valletta, Dubrovnik, Kotor, Sarande, Batumi, Essaouira, Sharm El Sheikh, Aqaba, Salalah, Duong Dong/Phu Quoc, El Nido/Palawan, Queenstown, Byron Bay, Punta Cana, Montego Bay, Tamarindo, Cartagena, Cusco, Ushuaia, San Pedro de Atacama, Mombasa.
+- GPI values corrected to exact GPI 2025 for all ranked countries (e.g. Greece 1.764 #45, Thailand 2.017 #86, Indonesia 1.786 #49, Tanzania 1.965 #73, Mauritius 1.586 #26).
+- Maldives, Seychelles, Fiji, Cape Verde, Malta and Hong Kong SAR are NOT ranked in GPI 2025 (163 countries): peace shown as neutral 6.0, explicitly labelled in-app — never an invented score/rank.
+- Accuracy: 83/83 country bounding-box pass; traps labelled (Jakarta vs Bali separate island, Nungwi not Stone Town, Male bars on resort islands, St Julian&#x27;s separate from Valletta, Machu Picchu separate from Cusco, Diani separate from Mombasa, Ksamil separate from Sarande).
+- December Sunbath+Bars+Peace top: Dubai 8.4, Sydney 8.3, Byron Bay 8.2, Gili Trawangan 7.9, Miami 7.8. Beach: Sharm El Sheikh 8.6.
+
+## v2 (2026-12-29)
+- Live weather now: Open-Meteo free API, no key, fetched only on tap per place (lat/lon from checked dataset); 3-day forecast; offline fallback message. Dataset/scores/plans work fully offline.
+- Climate score now recomputed in-app for the current month (was December-fixed in v1 data); best-month calendar = same Jan/Jul normals interpolation, top-3 months + 12-month strip, labelled estimate.
+- Compare 2 places: preset + all sub-scores, sun, current-month temp, best months, currency, cost index, winner on preset.
+- Visa rules summary per country (59 countries) with official source to verify; always passport-dependent, orientation only. Currency ISO + name per country; cost index approx. NYC=100.
+- Safety: GPI 2025 + honest placeholder — no live alerts claimed; button opens official GOV.UK foreign travel advice for the country.
+- Events: 56/83 places have curated recurring festivals/seasons with month; remaining 27 show honest &quot;check official tourism calendar&quot; fallback. Exact dates vary by year.
+- AI trip plan: offline 3-day template generated from verified named places — labelled template, not live AI, no bookings/prices invented.
+- Flight prices: external Google Flights live search link only; Voyagl invents no prices.
+- Accuracy checks in build.py: 83/83 bbox, extras coverage all countries, ISO currency format, event cities exist, best-month sanity (Dubai Nov/Mar/Dec, Sydney Jan, Reykjavik summer).
+</pre></main><footer>Voyagl · checked 2026-12-29 · <a href="methodology.html">Methodology</a> · <a href="privacy.html">Privacy</a></footer></body></html>
