@@ -23,7 +23,7 @@ jobs:
       - name: Collect
         run: python vault/collect.py
       - name: Verify
-        run: python vault/verify.py vault/ledger.json
+        run: python vault/verify.py "vault/ledger/$(date -u +%F).json"
       - name: Commit vault updates
         run: |
           git config user.name "github-actions[bot]"
