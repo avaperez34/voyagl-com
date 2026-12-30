@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-29",
- "layers": 1,
+ "updated_at": "2026-12-30",
+ "layers": 2,
  "places": 83,
  "countries": 59,
  "sources_registered": 14,
- "receipts_today": 2849,
- "receipts_total_all_layers": 2849,
+ "receipts_today": 2905,
+ "receipts_total_all_layers": 5754,
  "daily_target": 2000,
  "target_met_today": true,
- "changes_today": 0,
+ "changes_today": 45,
  "quarantined_today": 0,
  "accuracy": {
-  "checked_at": "2026-12-29",
-  "receipts_checked": 2849,
-  "passed": 2849,
+  "checked_at": "2026-12-30",
+  "receipts_checked": 2905,
+  "passed": 2905,
   "quarantined": 0,
   "pass_rate_pct": 100.0,
   "quarantine_reasons": {},
@@ -49,19 +49,15 @@
  },
  "tiers_today": {
   "editorial": 1577,
-  "official": 982,
+  "official": 1038,
   "authoritative": 243,
   "live-api": 47
  },
- "official_authoritative_pct": 43.0,
+ "official_authoritative_pct": 44.1,
  "blocked_sources": [
   {
    "source": "open-meteo",
    "reason": "blocked earlier (403/429), not retried today"
-  },
-  {
-   "source": "world-bank",
-   "reason": "fetch failed: TimeoutError"
   }
  ],
  "fetched": [
@@ -99,6 +95,11 @@
    "source": "world-bank",
    "status": 200,
    "url": "https://api.worldbank.org/v2/country/all/indicator/IS.AIR.PSGR?format=json&per_page=20000&date=2015:2026"
+  },
+  {
+   "source": "world-bank",
+   "status": 200,
+   "url": "https://api.worldbank.org/v2/country/all/indicator/IS.AIR.DPRT?format=json&per_page=20000&date=2015:2026"
   },
   {
    "source": "world-bank",
@@ -152,6 +153,24 @@
    "source": "World Bank IS.AIR.PSGR"
   },
   {
+   "place": "Fiji",
+   "field": "air_departures",
+   "value": 26145,
+   "unit": "departures",
+   "value_date": "2023",
+   "trend_vs_prev_year_pct": 289.76,
+   "source": "World Bank IS.AIR.DPRT"
+  },
+  {
+   "place": "Hong Kong SAR",
+   "field": "air_departures",
+   "value": 143874,
+   "unit": "departures",
+   "value_date": "2023",
+   "trend_vs_prev_year_pct": 158.5,
+   "source": "World Bank IS.AIR.DPRT"
+  },
+  {
    "place": "Dominican Republic",
    "field": "air_passengers",
    "value": 996238,
@@ -170,6 +189,15 @@
    "source": "World Bank IS.AIR.PSGR"
   },
   {
+   "place": "Dominican Republic",
+   "field": "air_departures",
+   "value": 18437,
+   "unit": "departures",
+   "value_date": "2023",
+   "trend_vs_prev_year_pct": 111.58,
+   "source": "World Bank IS.AIR.DPRT"
+  },
+  {
    "place": "Georgia",
    "field": "air_passengers",
    "value": 320810,
@@ -186,33 +214,6 @@
    "value_date": "2024",
    "trend_vs_prev_year_pct": 89.19,
    "source": "World Bank SM.POP.TOTL"
-  },
-  {
-   "place": "Fiji",
-   "field": "air_passengers",
-   "value": 2154560,
-   "unit": "passengers",
-   "value_date": "2023",
-   "trend_vs_prev_year_pct": 84.38,
-   "source": "World Bank IS.AIR.PSGR"
-  },
-  {
-   "place": "Malta",
-   "field": "migrant_stock",
-   "value": 199466,
-   "unit": "people",
-   "value_date": "2024",
-   "trend_vs_prev_year_pct": 73.81,
-   "source": "World Bank SM.POP.TOTL"
-  },
-  {
-   "place": "Malaysia",
-   "field": "air_passengers",
-   "value": 46698381,
-   "unit": "passengers",
-   "value_date": "2023",
-   "trend_vs_prev_year_pct": 66.74,
-   "source": "World Bank IS.AIR.PSGR"
   }
  ],
  "receipt_preview": [
@@ -223,8 +224,8 @@
    "value": 8.4,
    "unit": "/10",
    "source": "Voyagl preset score (published weights)",
-   "checked_at": "2026-12-29",
-   "change_type": "new"
+   "checked_at": "2026-12-30",
+   "change_type": "unchanged"
   },
   {
    "place": "Dubai",
@@ -233,8 +234,8 @@
    "value": 7.7,
    "unit": "/10",
    "source": "Voyagl preset score (published weights)",
-   "checked_at": "2026-12-29",
-   "change_type": "new"
+   "checked_at": "2026-12-30",
+   "change_type": "unchanged"
   },
   {
    "place": "Dubai",
@@ -243,8 +244,8 @@
    "value": 8.2,
    "unit": "/10",
    "source": "Voyagl preset score (published weights)",
-   "checked_at": "2026-12-29",
-   "change_type": "new"
+   "checked_at": "2026-12-30",
+   "change_type": "unchanged"
   },
   {
    "place": "Dubai",
@@ -253,8 +254,8 @@
    "value": 7.0,
    "unit": "/10",
    "source": "Voyagl preset score (published weights)",
-   "checked_at": "2026-12-29",
-   "change_type": "new"
+   "checked_at": "2026-12-30",
+   "change_type": "unchanged"
   },
   {
    "place": "Dubai",
@@ -263,8 +264,8 @@
    "value": 7.1,
    "unit": "/10",
    "source": "Voyagl preset score (published weights)",
-   "checked_at": "2026-12-29",
-   "change_type": "new"
+   "checked_at": "2026-12-30",
+   "change_type": "unchanged"
   },
   {
    "place": "Dubai",
@@ -273,8 +274,8 @@
    "value": 9.1,
    "unit": "/10",
    "source": "Voyagl sub-score (sourced/editorial tier, criteria published)",
-   "checked_at": "2026-12-29",
-   "change_type": "new"
+   "checked_at": "2026-12-30",
+   "change_type": "unchanged"
   },
   {
    "place": "Dubai",
@@ -283,8 +284,8 @@
    "value": 6.3,
    "unit": "/10",
    "source": "Voyagl sub-score (sourced/editorial tier, criteria published)",
-   "checked_at": "2026-12-29",
-   "change_type": "new"
+   "checked_at": "2026-12-30",
+   "change_type": "unchanged"
   },
   {
    "place": "Dubai",
@@ -293,8 +294,8 @@
    "value": 9,
    "unit": "/10",
    "source": "Voyagl sub-score (sourced/editorial tier, criteria published)",
-   "checked_at": "2026-12-29",
-   "change_type": "new"
+   "checked_at": "2026-12-30",
+   "change_type": "unchanged"
   },
   {
    "place": "Dubai",
@@ -303,8 +304,8 @@
    "value": 9,
    "unit": "/10",
    "source": "Voyagl sub-score (sourced/editorial tier, criteria published)",
-   "checked_at": "2026-12-29",
-   "change_type": "new"
+   "checked_at": "2026-12-30",
+   "change_type": "unchanged"
   },
   {
    "place": "Dubai",
@@ -313,8 +314,8 @@
    "value": 7,
    "unit": "/10",
    "source": "Voyagl sub-score (sourced/editorial tier, criteria published)",
-   "checked_at": "2026-12-29",
-   "change_type": "new"
+   "checked_at": "2026-12-30",
+   "change_type": "unchanged"
   },
   {
    "place": "Dubai",
@@ -323,8 +324,8 @@
    "value": 8.6,
    "unit": "/10",
    "source": "Voyagl sub-score (sourced/editorial tier, criteria published)",
-   "checked_at": "2026-12-29",
-   "change_type": "new"
+   "checked_at": "2026-12-30",
+   "change_type": "unchanged"
   },
   {
    "place": "Dubai",
@@ -333,15 +334,15 @@
    "value": 4.8,
    "unit": "/10",
    "source": "Voyagl sub-score (sourced/editorial tier, criteria published)",
-   "checked_at": "2026-12-29",
-   "change_type": "new"
+   "checked_at": "2026-12-30",
+   "change_type": "unchanged"
   }
  ],
  "price_feeds": {
-  "flights_prices": "NOT COLLECTED \u2014 no licensed feed/API key yet; air passenger/departure demand trends collected instead; live search links only, zero invented prices. Sample spec: Paris/London->place economy return +30/+60d, labelled route/date.",
-  "hotel_prices": "NOT COLLECTED \u2014 no licensed feed yet; Eurostat hotel-nights + World Bank tourism receipts trends collected. Sample spec: 3-star/5-star, 2 guests, +30d weekend, labelled property/date.",
-  "insurance_quotes": "NOT COLLECTED \u2014 no partner quote API; World Bank health-expenditure/out-of-pocket/private-share trends collected. Sample spec: ages 30/50/70 x 14-day holiday/90-day nomad/expat annual, labelled age/situation/date.",
-  "private_jet_costs": "NOT COLLECTED \u2014 no licensed charter feed; broker marketing ranges not scraped/invented. Sample spec: Paris-Dubai/London-Dubai/Paris-Nice/Dubai-Maldives/New York-Miami, light/midsize/heavy, cost/hour + route total, empty-leg separate, labelled route/aircraft/date. Trend proxy: air departures/passengers."
+  "flights_prices": "NOT COLLECTED — no licensed feed/API key yet; air passenger/departure demand trends collected instead; live search links only, zero invented prices. Sample spec: Paris/London->place economy return +30/+60d, labelled route/date.",
+  "hotel_prices": "NOT COLLECTED — no licensed feed yet; Eurostat hotel-nights + World Bank tourism receipts trends collected. Sample spec: 3-star/5-star, 2 guests, +30d weekend, labelled property/date.",
+  "private_jet_costs": "NOT COLLECTED — no licensed charter feed; broker marketing ranges not scraped/invented. Sample spec: Paris-Dubai/London-Dubai/Paris-Nice/Dubai-Maldives/New York-Miami, light/midsize/heavy, cost/hour + route total, empty-leg separate, labelled route/aircraft/date. Trend proxy: air departures/passengers.",
+  "insurance_quotes": "NOT COLLECTED — no partner quote API; World Bank health-expenditure/out-of-pocket/private-share trends collected. Sample spec: ages 30/50/70 x 14-day holiday/90-day nomad/expat annual, labelled age/situation/date."
  },
  "routine": "Daily script-first collector (GitHub Actions workflow pending repo permission; bulk requests, 403/429 stop, double-verify + quarantine)"
 }
