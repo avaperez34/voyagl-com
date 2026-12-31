@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-30",
- "receipts_checked": 2905,
- "passed": 2905,
+ "checked_at": "2026-12-31",
+ "receipts_checked": 2849,
+ "passed": 2849,
  "quarantined": 0,
  "pass_rate_pct": 100.0,
  "quarantine_reasons": {},
