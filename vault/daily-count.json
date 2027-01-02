@@ -1,19 +1,19 @@
 {
- "updated_at": "2027-01-01",
- "layers": 4,
+ "updated_at": "2027-01-02",
+ "layers": 5,
  "places": 83,
  "countries": 59,
  "sources_registered": 14,
- "receipts_today": 2850,
- "receipts_total_all_layers": 11453,
+ "receipts_today": 2905,
+ "receipts_total_all_layers": 14358,
  "daily_target": 2000,
  "target_met_today": true,
  "changes_today": 45,
  "quarantined_today": 0,
  "accuracy": {
-  "checked_at": "2027-01-01",
-  "receipts_checked": 2850,
-  "passed": 2850,
+  "checked_at": "2027-01-02",
+  "receipts_checked": 2905,
+  "passed": 2905,
   "quarantined": 0,
   "pass_rate_pct": 100.0,
   "quarantine_reasons": {},
@@ -49,11 +49,11 @@
  },
  "tiers_today": {
   "editorial": 1577,
-  "official": 983,
+  "official": 1038,
   "authoritative": 243,
   "live-api": 47
  },
- "official_authoritative_pct": 43.0,
+ "official_authoritative_pct": 44.1,
  "blocked_sources": [
   {
    "source": "open-meteo",
@@ -133,7 +133,7 @@
   },
   {
    "source": "world-bank",
-   "status": "error:TimeoutError",
+   "status": 200,
    "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.PVTD.CH.ZS?format=json&per_page=20000&date=2015:2026"
   },
   {
@@ -224,7 +224,7 @@
    "value": 8.4,
    "unit": "/10",
    "source": "Voyagl preset score (published weights)",
-   "checked_at": "2027-01-01",
+   "checked_at": "2027-01-02",
    "change_type": "unchanged"
   },
   {
@@ -234,7 +234,7 @@
    "value": 7.7,
    "unit": "/10",
    "source": "Voyagl preset score (published weights)",
-   "checked_at": "2027-01-01",
+   "checked_at": "2027-01-02",
    "change_type": "unchanged"
   },
   {
@@ -244,7 +244,7 @@
    "value": 8.2,
    "unit": "/10",
    "source": "Voyagl preset score (published weights)",
-   "checked_at": "2027-01-01",
+   "checked_at": "2027-01-02",
    "change_type": "unchanged"
   },
   {
@@ -254,7 +254,7 @@
    "value": 7.0,
    "unit": "/10",
    "source": "Voyagl preset score (published weights)",
-   "checked_at": "2027-01-01",
+   "checked_at": "2027-01-02",
    "change_type": "unchanged"
   },
   {
@@ -264,7 +264,7 @@
    "value": 7.1,
    "unit": "/10",
    "source": "Voyagl preset score (published weights)",
-   "checked_at": "2027-01-01",
+   "checked_at": "2027-01-02",
    "change_type": "unchanged"
   },
   {
@@ -274,7 +274,7 @@
    "value": 9.1,
    "unit": "/10",
    "source": "Voyagl sub-score (sourced/editorial tier, criteria published)",
-   "checked_at": "2027-01-01",
+   "checked_at": "2027-01-02",
    "change_type": "unchanged"
   },
   {
@@ -284,7 +284,7 @@
    "value": 6.3,
    "unit": "/10",
    "source": "Voyagl sub-score (sourced/editorial tier, criteria published)",
-   "checked_at": "2027-01-01",
+   "checked_at": "2027-01-02",
    "change_type": "unchanged"
   },
   {
@@ -294,7 +294,7 @@
    "value": 9,
    "unit": "/10",
    "source": "Voyagl sub-score (sourced/editorial tier, criteria published)",
-   "checked_at": "2027-01-01",
+   "checked_at": "2027-01-02",
    "change_type": "unchanged"
   },
   {
@@ -304,7 +304,7 @@
    "value": 9,
    "unit": "/10",
    "source": "Voyagl sub-score (sourced/editorial tier, criteria published)",
-   "checked_at": "2027-01-01",
+   "checked_at": "2027-01-02",
    "change_type": "unchanged"
   },
   {
@@ -314,7 +314,7 @@
    "value": 7,
    "unit": "/10",
    "source": "Voyagl sub-score (sourced/editorial tier, criteria published)",
-   "checked_at": "2027-01-01",
+   "checked_at": "2027-01-02",
    "change_type": "unchanged"
   },
   {
@@ -324,7 +324,7 @@
    "value": 8.6,
    "unit": "/10",
    "source": "Voyagl sub-score (sourced/editorial tier, criteria published)",
-   "checked_at": "2027-01-01",
+   "checked_at": "2027-01-02",
    "change_type": "unchanged"
   },
   {
@@ -334,7 +334,7 @@
    "value": 4.8,
    "unit": "/10",
    "source": "Voyagl sub-score (sourced/editorial tier, criteria published)",
-   "checked_at": "2027-01-01",
+   "checked_at": "2027-01-02",
    "change_type": "unchanged"
   }
  ],
